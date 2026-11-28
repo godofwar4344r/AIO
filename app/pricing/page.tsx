@@ -4,7 +4,7 @@ import { AioInnerPage } from "@/components/AioInnerPage";
 export const metadata: Metadata = {
   title: "Pricing & Plans | AIO — AI Integration & Operations",
   description:
-    "Book a free AIO demo, then choose a ₹15,000 website build, monthly website management, or a complete managed website and GPT Ads plan.",
+    "Book a free AIO demo. Choose a ₹15,000 website build or recurring plans with three months free on annual billing.",
 };
 
 export default function PricingPage() {
@@ -13,7 +13,7 @@ export default function PricingPage() {
       badge="Investment & Plans"
       title="Start with a Free Demo."
       accentWord="Choose how far we take it."
-      subtitle="Tell us about your business and share its Google Maps listing. We’ll prepare a free demo before you decide. Prices below are in INR; monthly plans are recurring."
+      subtitle="Tell us about your business and share its Google Maps listing. We’ll prepare a free demo before you decide. Prices are in INR. For recurring plans, annual billing gives you 12 months of service for the price of 9."
       primaryCta="Book Free Demo"
       sections={[
         {
@@ -40,6 +40,24 @@ export default function PricingPage() {
           body: "GPT Ads can be purchased separately for ₹10,000 per month. Choose website management plus ads together for ₹20,000 per month. Ad spend, if applicable, should be agreed separately before launch.",
           metric: "Ads only or combined plan",
         },
+        {
+          eyebrow: "Annual • Managed Website",
+          heading: "₹1,35,000 / year",
+          body: "Pay for 9 months and get 12 months of website hosting and management. That saves ₹45,000 compared with paying ₹15,000 monthly.",
+          metric: "3 months free · save ₹45,000",
+        },
+        {
+          eyebrow: "Annual • GPT Ads",
+          heading: "₹90,000 / year",
+          body: "Pay for 9 months and get 12 months of GPT Ads management. That saves ₹30,000 compared with paying ₹10,000 monthly. Ad spend is separate.",
+          metric: "3 months free · save ₹30,000",
+        },
+        {
+          eyebrow: "Annual • Managed Website + GPT Ads",
+          heading: "₹1,80,000 / year",
+          body: "Pay for 9 months and get 12 months of website hosting, management, and GPT Ads management. That saves ₹60,000 compared with paying ₹20,000 monthly. Ad spend is separate.",
+          metric: "3 months free · save ₹60,000",
+        },
       ]}
       highlights={[
         "Free demo: Share your business name and Google Maps listing when booking",
@@ -47,6 +65,7 @@ export default function PricingPage() {
         "GPT Ads: ₹10,000 per month",
         "Managed website with hosting: ₹15,000 per month",
         "Managed website + GPT Ads: ₹20,000 per month; ad spend, if any, is separate",
+        "Annual plans: pay for 9 months and get 12 months of service (25% off recurring plan fees)",
         "Book a free walkthrough before choosing a plan",
       ]}
     />

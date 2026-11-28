@@ -2426,7 +2426,7 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
     }
 
     // --------------------------------------------------------------
-    // 5. Pricing Toggle ("Quarterly" / "Yearly")
+    // 5. Pricing Toggle ("Monthly" / "Yearly")
     // --------------------------------------------------------------
     const pricingSection = root.querySelector<HTMLElement>("#pricing");
     if (pricingSection) {
@@ -2478,11 +2478,13 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
           qBtn.setAttribute("aria-checked", String(!isYearly));
           qBtn.classList.toggle("text-white", !isYearly);
           qBtn.classList.toggle("text-[#6B6B6B]", isYearly);
+          qBtn.textContent = "Monthly";
         }
         if (yBtn) {
           yBtn.setAttribute("aria-checked", String(isYearly));
           yBtn.classList.toggle("text-white", isYearly);
           yBtn.classList.toggle("text-[#6B6B6B]", !isYearly);
+          yBtn.innerHTML = 'Yearly<span class="px-[7px] py-[3px] max-md:px-[2vw] max-md:py-[1vw] transition-colors duration-700 text-primary">3 months free</span>';
           const span = yBtn.querySelector<HTMLElement>("span.rounded-full, span:last-child");
           if (span) {
             if (isYearly) {
@@ -2499,34 +2501,58 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
         const activeBtn = isYearly ? yBtn : qBtn;
         if (activeBtn) updatePill(activeBtn);
 
-        // Update Basic Only Build Card (₹20,000 one-time)
+        // Update Basic website build card (₹15,000 one-time)
         if (proCard) {
           const srOnly = proCard.querySelector<HTMLElement>(".sr-only");
-          if (srOnly) srOnly.textContent = "20,000";
-          setDigits(proCard, [2, 0]);
+          if (srOnly) srOnly.textContent = "15,000";
+          setDigits(proCard, [1, 5]);
+          const title = proCard.querySelector<HTMLElement>("h3");
+          const description = proCard.querySelector<HTMLElement>(".type-body-lg");
+          const billed = proCard.querySelector<HTMLElement>("[data-aio-billed='basic']");
+          const notice = proCard.querySelector<HTMLElement>("[data-aio-notice='basic']");
+          const action = proCard.querySelector<HTMLElement>("#pricing-plans-home-button-pro");
+          if (title) title.textContent = "Basic Website Build";
+          if (description) description.textContent = "Free demo included · responsive website build and handover";
+          if (billed) billed.textContent = "₹15,000 one-time build · free demo included";
+          if (notice) notice.textContent = "Hosting, management, and GPT Ads are separate services";
+          action?.setAttribute("data-aio-plan", "Basic Website Build (₹15,000 — free demo included)");
         }
 
-        // Update Premium Managed Card (₹50,000 build + ₹25,000/mo)
+        // Update managed website + GPT Ads card; annual billing gives three months free.
         if (plusCard) {
           const srOnly = plusCard.querySelector<HTMLElement>(".sr-only");
-          if (srOnly) srOnly.textContent = isYearly ? "25,000" : "50,000";
-          setDigits(plusCard, isYearly ? [2, 5] : [5, 0]);
+          if (srOnly) srOnly.textContent = isYearly ? "180,000" : "20,000";
+          setDigits(plusCard, isYearly ? [1, 8] : [2, 0]);
+          const title = plusCard.querySelector<HTMLElement>("h3");
+          const description = plusCard.querySelector<HTMLElement>(".type-body-lg");
+          if (title) title.textContent = "Managed Website + GPT Ads";
+          if (description) {
+            description.textContent = isYearly
+              ? "12 months of website management + GPT Ads · ad spend separate"
+              : "Website management + GPT Ads · ad spend separate";
+          }
 
           const suffixEl = plusCard.querySelector<HTMLElement>("[data-aio-suffix='managed']");
+          const thousandsEl = plusCard.querySelector<HTMLElement>(".aio-price-digits > span:last-child");
+          if (thousandsEl) thousandsEl.textContent = isYearly ? "0k" : ",000";
           if (suffixEl) {
-            suffixEl.textContent = isYearly ? "/mo ongoing" : "+ ₹25k/mo";
+            suffixEl.textContent = isYearly ? "/year" : "/month";
           }
 
           const billed = plusCard.querySelector<HTMLElement>("[data-aio-billed='managed']");
           const notice = plusCard.querySelector<HTMLElement>("[data-aio-notice='managed']");
           if (billed) {
             billed.textContent = isYearly
-              ? "₹25,000/mo managed retainer · after ₹50,000 initial build & setup"
-              : "₹50,000 initial build + ₹25,000/mo — everything managed by us";
+              ? "₹1,80,000/year · pay for 9 months, get 12 · save ₹60,000"
+              : "₹20,000/month · website management + GPT Ads";
           }
           if (notice) {
-            notice.textContent = "Making, deploying, maintaining, GPT Ads + SEO & monthly reports";
+            notice.textContent = "Website hosting + management and GPT Ads; ad spend billed separately";
           }
+          const action = plusCard.querySelector<HTMLElement>("#pricing-plans-home-button-plus");
+          action?.setAttribute("data-aio-plan", isYearly
+            ? "Managed Website + GPT Ads (₹1,80,000/year — 3 months free)"
+            : "Managed Website + GPT Ads (₹20,000/month)");
         }
       };
 
@@ -2541,6 +2567,7 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
 
       qBtn?.addEventListener("click", onQClick);
       yBtn?.addEventListener("click", onYClick);
+      setCycle("q", false);
 
       cleanups.push(() => {
         qBtn?.removeEventListener("click", onQClick);

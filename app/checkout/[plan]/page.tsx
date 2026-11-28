@@ -16,6 +16,13 @@ const PLANS: Record<string, { name: string; price: string; billing: string; summ
     summary:
       "We host and manage your website and manage GPT Ads. Any advertising spend is agreed and billed separately.",
   },
+  "managed-yearly": {
+    name: "Managed Website + GPT Ads (Annual)",
+    price: "₹1,80,000 / year",
+    billing: "12 months of service; pay for 9",
+    summary:
+      "Website hosting and management plus GPT Ads management for a year. Save ₹60,000 compared with 12 monthly payments. Advertising spend is separate.",
+  },
   growth: {
     name: "GPT Ads Management",
     price: "₹10,000 / month",
@@ -23,12 +30,26 @@ const PLANS: Record<string, { name: string; price: string; billing: string; summ
     summary:
       "Monthly GPT Ads management. Advertising spend is not included and will be agreed separately.",
   },
+  "growth-yearly": {
+    name: "GPT Ads Management (Annual)",
+    price: "₹90,000 / year",
+    billing: "12 months of service; pay for 9",
+    summary:
+      "GPT Ads management for a year. Save ₹30,000 compared with 12 monthly payments. Advertising spend is separate.",
+  },
   enterprise: {
     name: "Managed Website",
     price: "₹15,000 / month",
     billing: "Website hosting and management",
     summary:
       "We host and manage your website, including ongoing maintenance.",
+  },
+  "enterprise-yearly": {
+    name: "Managed Website (Annual)",
+    price: "₹1,35,000 / year",
+    billing: "12 months of service; pay for 9",
+    summary:
+      "Website hosting and management for a year. Save ₹45,000 compared with 12 monthly payments.",
   },
 };
 
@@ -59,7 +80,7 @@ export default async function CheckoutPlanPage({ params }: { params: Promise<{ p
         {
           eyebrow: "Step 02 • Deployment & Growth Execution",
           heading: "Managed Website & GPT Ads",
-          body: "Choose website hosting and management for ₹15,000/month, GPT Ads management for ₹10,000/month, or both for ₹20,000/month. Advertising spend is separate.",
+          body: "Monthly: website hosting and management ₹15,000, GPT Ads ₹10,000, or both ₹20,000. Yearly: pay for 9 months and get 12 months of service. Advertising spend is separate.",
           metric: "End-to-End Ownership",
         },
       ]}
