@@ -4,7 +4,7 @@ import { AioInnerPage } from "@/components/AioInnerPage";
 export const metadata: Metadata = {
   title: "Pricing & Plans | AIO — AI Integration & Operations",
   description:
-    "Book a free AIO demo. Choose a ₹15,000 website build or recurring plans with three months free on annual billing.",
+    "Book a free AIO demo. Choose a ₹20,000 Basic build, a ₹50,000 Premium build, or managed services with three months free on annual billing.",
 };
 
 export default function PricingPage() {
@@ -24,9 +24,15 @@ export default function PricingPage() {
         },
         {
           eyebrow: "Plan 01 • Basic (Only Build)",
-          heading: "₹15,000 one-time website build",
+          heading: "₹20,000 one-time website build",
           body: "A custom website build with a free demo included. Includes responsive implementation and handover. Hosting, ongoing maintenance, and advertising are separate services.",
           metric: "Build only · demo included",
+        },
+        {
+          eyebrow: "Plan 01 • Premium Website Build",
+          heading: "₹50,000 one-time website build",
+          body: "A premium custom website with the free demo included, responsive implementation, and handover. Hosting and ongoing management are available separately.",
+          metric: "Premium build · demo included",
         },
         {
           eyebrow: "Plan 02 • Premium Website Management",
@@ -61,7 +67,8 @@ export default function PricingPage() {
       ]}
       highlights={[
         "Free demo: Share your business name and Google Maps listing when booking",
-        "Basic website build: ₹15,000 one time; demo included",
+        "Basic website build: ₹20,000 one time; demo included",
+        "Premium website build: ₹50,000 one time; demo included",
         "GPT Ads: ₹10,000 per month",
         "Managed website with hosting: ₹15,000 per month",
         "Managed website + GPT Ads: ₹20,000 per month; ad spend, if any, is separate",

@@ -2501,11 +2501,11 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
         const activeBtn = isYearly ? yBtn : qBtn;
         if (activeBtn) updatePill(activeBtn);
 
-        // Update Basic website build card (₹15,000 one-time)
+        // Update Basic website build card (₹20,000 one-time)
         if (proCard) {
           const srOnly = proCard.querySelector<HTMLElement>(".sr-only");
-          if (srOnly) srOnly.textContent = "15,000";
-          setDigits(proCard, [1, 5]);
+          if (srOnly) srOnly.textContent = "20,000";
+          setDigits(proCard, [2, 0]);
           const title = proCard.querySelector<HTMLElement>("h3");
           const description = proCard.querySelector<HTMLElement>(".type-body-lg");
           const billed = proCard.querySelector<HTMLElement>("[data-aio-billed='basic']");
@@ -2513,46 +2513,38 @@ export default function VaultClient({ siteHtml, loaderHtml }: Props) {
           const action = proCard.querySelector<HTMLElement>("#pricing-plans-home-button-pro");
           if (title) title.textContent = "Basic Website Build";
           if (description) description.textContent = "Free demo included · responsive website build and handover";
-          if (billed) billed.textContent = "₹15,000 one-time build · free demo included";
+          if (billed) billed.textContent = "₹20,000 one-time build · free demo included";
           if (notice) notice.textContent = "Hosting, management, and GPT Ads are separate services";
-          action?.setAttribute("data-aio-plan", "Basic Website Build (₹15,000 — free demo included)");
+          action?.setAttribute("data-aio-plan", "Basic Website Build (₹20,000 — free demo included)");
         }
 
-        // Update managed website + GPT Ads card; annual billing gives three months free.
+        // Update Premium website build card; ongoing management is priced separately.
         if (plusCard) {
           const srOnly = plusCard.querySelector<HTMLElement>(".sr-only");
-          if (srOnly) srOnly.textContent = isYearly ? "180,000" : "20,000";
-          setDigits(plusCard, isYearly ? [1, 8] : [2, 0]);
+          if (srOnly) srOnly.textContent = "50,000";
+          setDigits(plusCard, [5, 0]);
           const title = plusCard.querySelector<HTMLElement>("h3");
           const description = plusCard.querySelector<HTMLElement>(".type-body-lg");
-          if (title) title.textContent = "Managed Website + GPT Ads";
+          if (title) title.textContent = "Premium Website Build";
           if (description) {
-            description.textContent = isYearly
-              ? "12 months of website management + GPT Ads · ad spend separate"
-              : "Website management + GPT Ads · ad spend separate";
+            description.textContent = "Free demo included · premium design, responsive build, and handover";
           }
 
           const suffixEl = plusCard.querySelector<HTMLElement>("[data-aio-suffix='managed']");
           const thousandsEl = plusCard.querySelector<HTMLElement>(".aio-price-digits > span:last-child");
-          if (thousandsEl) thousandsEl.textContent = isYearly ? "0k" : ",000";
-          if (suffixEl) {
-            suffixEl.textContent = isYearly ? "/year" : "/month";
-          }
+          if (thousandsEl) thousandsEl.textContent = ",000";
+          if (suffixEl) suffixEl.textContent = "one-time";
 
           const billed = plusCard.querySelector<HTMLElement>("[data-aio-billed='managed']");
           const notice = plusCard.querySelector<HTMLElement>("[data-aio-notice='managed']");
           if (billed) {
-            billed.textContent = isYearly
-              ? "₹1,80,000/year · pay for 9 months, get 12 · save ₹60,000"
-              : "₹20,000/month · website management + GPT Ads";
+            billed.textContent = "₹50,000 one-time premium build · free demo included";
           }
           if (notice) {
-            notice.textContent = "Website hosting + management and GPT Ads; ad spend billed separately";
+            notice.textContent = "Hosting and management available from ₹15,000/month; GPT Ads from ₹10,000/month";
           }
           const action = plusCard.querySelector<HTMLElement>("#pricing-plans-home-button-plus");
-          action?.setAttribute("data-aio-plan", isYearly
-            ? "Managed Website + GPT Ads (₹1,80,000/year — 3 months free)"
-            : "Managed Website + GPT Ads (₹20,000/month)");
+          action?.setAttribute("data-aio-plan", "Premium Website Build (₹50,000 — free demo included)");
         }
       };
 

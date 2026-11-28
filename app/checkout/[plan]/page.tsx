@@ -4,10 +4,17 @@ import { AioInnerPage } from "@/components/AioInnerPage";
 const PLANS: Record<string, { name: string; price: string; billing: string; summary: string }> = {
   basic: {
     name: "Basic — Only Build",
-    price: "₹15,000 one-time",
+    price: "₹20,000 one-time",
     billing: "Website build; free demo included",
     summary:
       "Custom website build with responsive implementation and handover. Hosting, ongoing maintenance, and advertising are separate services.",
+  },
+  premium: {
+    name: "Premium Website Build",
+    price: "₹50,000 one-time",
+    billing: "Premium website build; free demo included",
+    summary:
+      "Premium custom website build with responsive implementation and handover. Hosting, ongoing maintenance, and advertising are separate services.",
   },
   managed: {
     name: "Managed Website + GPT Ads",
