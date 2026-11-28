@@ -1,0 +1,5459 @@
+[
+  {
+    "name": "creepy-background",
+    "slug": "creepy-background",
+    "title": "Creepy Background",
+    "description": "A dark, fluid background where glowing purple and molten-orange patterns twist, spread, and dissolve into an ever-changing abstract landscape.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "CreepyBackground",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/creepy-background.jpg",
+    "videoUrl": "creepy-background.mp4",
+    "installCommand": "npx aio-ui add creepy-background",
+    "previewUrl": null,
+    "orderRank": "0|002j4i:",
+    "addedAt": 1793604900000,
+    "lastUpdated": 1793624830000
+  },
+  {
+    "name": "arc-light",
+    "slug": "arc-light",
+    "title": "Arc Light",
+    "description": "A fluid animated background where luminous orange arcs bend, overlap, and dissolve into flowing waves of light against a near-black canvas.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "ArcLight",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/arc-light.jpg",
+    "videoUrl": "arc-light.mp4",
+    "installCommand": "npx aio-ui add arc-light",
+    "previewUrl": null,
+    "orderRank": "0|0035wm:",
+    "addedAt": 1793604900000,
+    "lastUpdated": 1793625114000
+  },
+  {
+    "name": "flower-field",
+    "slug": "flower-field",
+    "title": "Flower Field",
+    "description": "A luminous flower field where delicate pastel blossoms emerge among glowing lights, transforming a dark canvas into a colourful, animated garden.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "@react-three/postprocessing",
+      "postprocessing"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "FlowerField",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/flower-field.jpg",
+    "videoUrl": "flower-field.mp4",
+    "installCommand": "npx aio-ui add flower-field",
+    "previewUrl": null,
+    "orderRank": "0|004fgv:",
+    "addedAt": 1793616960000,
+    "lastUpdated": 1793624855000
+  },
+  {
+    "name": "aurora-ribbon",
+    "slug": "aurora-ribbon",
+    "title": "Aurora Ribbon",
+    "description": "A flowing aurora-inspired background where luminous ribbons twist, overlap, and dissolve into soft waves of cyan-green light against a dark canvas.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "AuroraRibbon",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/aurora-ribbon.jpg",
+    "videoUrl": "aurora-ribbon.mp4",
+    "installCommand": "npx aio-ui add aurora-ribbon",
+    "previewUrl": null,
+    "orderRank": "0|004gw4:",
+    "addedAt": 1793604900000,
+    "lastUpdated": 1793624922000
+  },
+  {
+    "name": "ascii-dome",
+    "slug": "ascii-dome",
+    "title": "ASCII Dome",
+    "description": "An animated ASCII background where glowing characters form a flowing digital landscape, with dark dome-like waves rising through vibrant purple and magenta light.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "AsciiDome",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/ascii-dome.jpg",
+    "videoUrl": "ascii-dome.mp4",
+    "installCommand": "npx aio-ui add ascii-dome",
+    "previewUrl": null,
+    "orderRank": "0|004j10:",
+    "addedAt": 1793605980000,
+    "lastUpdated": 1793625116000
+  },
+  {
+    "name": "opal-flow",
+    "slug": "opal-flow",
+    "title": "Opal Flow",
+    "description": "A fluid animated background where iridescent waves of pink, lavender, and cyan blend into flowing, pearlescent gradients that continuously shift and reshape.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "OpalFlow",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/opal-flow.jpg",
+    "videoUrl": "opal-flow.mp4",
+    "installCommand": "npx aio-ui add opal-flow",
+    "previewUrl": null,
+    "orderRank": "0|004l5w:",
+    "addedAt": 1793605980000,
+    "lastUpdated": 1793624882000
+  },
+  {
+    "name": "neon-streak",
+    "slug": "neon-streak",
+    "title": "Neon Streak",
+    "description": "A glowing neon light trail that twists, loops, and flows across a dark, atmospheric background, creating a continuous display of fluid motion.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "NeonStreak",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/neon-streak.jpg",
+    "videoUrl": "neon-streak.mp4",
+    "installCommand": "npx aio-ui add neon-streak",
+    "previewUrl": null,
+    "orderRank": "0|004ml5:",
+    "addedAt": 1793604900000,
+    "lastUpdated": 1793624958000
+  },
+  {
+    "name": "moss-grid",
+    "slug": "moss-grid",
+    "title": "Moss Grid",
+    "description": "An atmospheric 3D background where luminous grid particles ripple across an undulating, moss-like landscape, blending organic motion with digital precision.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "postprocessing"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "MossGrid",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/moss-grid.jpg",
+    "videoUrl": "moss-grid.mp4",
+    "installCommand": "npx aio-ui add moss-grid",
+    "previewUrl": null,
+    "orderRank": "0|004nar:",
+    "addedAt": 1793605980000,
+    "lastUpdated": 1793624986000
+  },
+  {
+    "name": "grassy-background",
+    "slug": "grassy-background",
+    "title": "Grassy Background",
+    "description": "A flowing 3D grass landscape where thousands of fine green blades sway in wind-like waves, creating a natural sense of depth and movement.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "GrassyBackground",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/grassy-background.jpg",
+    "videoUrl": "grassy-background.mp4",
+    "installCommand": "npx aio-ui add grassy-background",
+    "previewUrl": null,
+    "orderRank": "0|004o0e:",
+    "addedAt": 1793604900000,
+    "lastUpdated": 1793624944000
+  },
+  {
+    "name": "ascii-band",
+    "slug": "ascii-band",
+    "title": "ASCII Band",
+    "description": "An abstract animated background where luminous violet bands curl, stretch, and flow through deep indigo gradients, creating a continuous landscape of light and motion.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "AsciiBand",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/ascii-band.jpg",
+    "videoUrl": "ascii-band.mp4",
+    "installCommand": "npx aio-ui add ascii-band",
+    "previewUrl": null,
+    "orderRank": "0|004qux:",
+    "addedAt": 1793605980000,
+    "lastUpdated": 1793624868000
+  },
+  {
+    "name": "portal-carousel",
+    "slug": "portal-carousel",
+    "title": "Portal Carousel",
+    "description": "A fullscreen image carousel where the next slide emerges from a smaller portal and expands to take over the screen.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "PortalCarousel",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/portal-carousel.jpg",
+    "videoUrl": "portal-carousel.mp4",
+    "installCommand": "npx aio-ui add portal-carousel",
+    "previewUrl": null,
+    "orderRank": "0|004wjy:",
+    "addedAt": 1793016240000,
+    "lastUpdated": 1793625025000
+  },
+  {
+    "name": "gsap-flip-card",
+    "slug": "gsap-flip-card",
+    "title": "GSAP Flip Card",
+    "description": "A thumbnail-to-preview card component for portfolios, product galleries, case-study visuals, travel stories, editorial pages, and image-led interfaces where the selected card should feel physically connected to its new position.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "GsapFlipCard",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/gsap-flip-card.jpg",
+    "videoUrl": "gsap-flip-card.mp4",
+    "installCommand": "npx aio-ui add gsap-flip-card",
+    "previewUrl": "/gsap-flip-card",
+    "orderRank": "0|005290:",
+    "addedAt": 1789042560000,
+    "lastUpdated": 1789042618472
+  },
+  {
+    "name": "image-pixel-reveal",
+    "slug": "image-pixel-reveal",
+    "title": "Image Pixel Reveal",
+    "description": "A scroll-triggered image reveal where square pixel blocks clip in along a chosen direction until the image is fully sharp, played once on entry or scrubbed with scroll.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ImagePixelReveal",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/image-pixel-reveal.jpg",
+    "videoUrl": "image-pixel-reveal.mp4",
+    "installCommand": "npx aio-ui add image-pixel-reveal",
+    "previewUrl": null,
+    "orderRank": "0|00cnmi:",
+    "addedAt": 1793016780000,
+    "lastUpdated": 1793625003000
+  },
+  {
+    "name": "parallax-strip-slider",
+    "slug": "parallax-strip-slider",
+    "title": "Parallax Strip Slider",
+    "description": "A split-image carousel for portfolios, campaign pages, product showcases, editorial visuals, and brand-led landing sections where image transitions should feel designed rather than simply swapped.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ParallaxStripSlider",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/parallax-strip-slider.jpg",
+    "videoUrl": "parallax-strip-slider.mp4",
+    "installCommand": "npx aio-ui add parallax-strip-slider",
+    "previewUrl": null,
+    "orderRank": "0|00k900:",
+    "addedAt": 1788775920000,
+    "lastUpdated": 1788775920000
+  },
+  {
+    "name": "information-drawer",
+    "slug": "information-drawer",
+    "title": "Information Drawer",
+    "description": "A card-to-drawer component for team profiles, portfolio entries, product details, service explainers, talent directories, editorial cards, and image-led collections where browsing should stay fast but details still need space.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "InformationDrawer",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/information-drawer.jpg",
+    "videoUrl": "information-drawer.mp4",
+    "installCommand": "npx aio-ui add information-drawer",
+    "previewUrl": null,
+    "orderRank": "0|014i00:",
+    "addedAt": 1788761880000,
+    "lastUpdated": 1788761880000
+  },
+  {
+    "name": "stack-spread",
+    "slug": "stack-spread",
+    "title": "Stack Spread",
+    "description": "A stack-to-spread hero component for portfolios, creative studios, product launches, campaign pages, and brand-led landing sections where imagery should move from compression into expression.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "StackSpread",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/stack-spread.jpg",
+    "videoUrl": "stack-spread.mp4",
+    "installCommand": "npx aio-ui add stack-spread",
+    "previewUrl": "/stack-spread",
+    "orderRank": "0|029001:",
+    "addedAt": 1788775140000,
+    "lastUpdated": 1788775140000
+  },
+  {
+    "name": "liquid-shatter",
+    "slug": "liquid-shatter",
+    "title": "Liquid Shatter",
+    "description": "An interactive WebGL effect that combines fluid light trails, curved geometry, and particle fragmentation into a responsive visual experience.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "LiquidShatter",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/liquid-shatter.jpg",
+    "videoUrl": "liquid-shatter.mp4",
+    "installCommand": "npx aio-ui add liquid-shatter",
+    "previewUrl": null,
+    "orderRank": "0|02t901:",
+    "addedAt": 1792141440000,
+    "lastUpdated": 1792141440000
+  },
+  {
+    "name": "shiny-button",
+    "slug": "shiny-button",
+    "title": "Shiny Button",
+    "description": "A glossy animated button component for hero CTAs, pricing actions, upgrade prompts, product launches, and conversion sections where the primary action needs a little more pull.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "ShinyButton",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/shiny-button.jpg",
+    "videoUrl": "shiny-button.mp4",
+    "installCommand": "npx aio-ui add shiny-button",
+    "previewUrl": null,
+    "orderRank": "0|03di02:",
+    "addedAt": 1789480140000,
+    "lastUpdated": 1789480140000
+  },
+  {
+    "name": "timeline",
+    "slug": "timeline",
+    "title": "Timeline",
+    "description": "A scroll-friendly timeline component for product roadmaps, company histories, launch stories, case-study progressions, and process pages where time needs to feel designed rather than dumped into a list.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "Timeline",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/timeline.jpg",
+    "videoUrl": "timeline.mp4",
+    "installCommand": "npx aio-ui add timeline",
+    "previewUrl": "/timeline",
+    "orderRank": "0|04i003:",
+    "addedAt": 1788758280000,
+    "lastUpdated": 1788758280000
+  },
+  {
+    "name": "dotted-trail",
+    "slug": "dotted-trail",
+    "title": "Dotted Trail",
+    "description": "A pointer-reactive cursor effect for SaaS heroes, AI products, developer tools, creative portfolios, technical landing pages, and interactive editorial sections where the background should respond without stealing the interface.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "DottedTrail",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/dotted-trail.jpg",
+    "videoUrl": "dotted-trail.mp4",
+    "installCommand": "npx aio-ui add dotted-trail",
+    "previewUrl": null,
+    "orderRank": "0|05mi03:",
+    "addedAt": 1789994520000,
+    "lastUpdated": 1789994520000
+  },
+  {
+    "name": "metallic-button",
+    "slug": "metallic-button",
+    "title": "Metallic Button",
+    "description": "A premium button component for luxury interfaces, product launches, portfolio CTAs, pricing actions, and dark landing pages where the button should feel tactile, weighty, and deliberately finished.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "MetallicButton",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/metallic-button.jpg",
+    "videoUrl": "metallic-button.mp4",
+    "installCommand": "npx aio-ui add metallic-button",
+    "previewUrl": null,
+    "orderRank": "0|06r004:",
+    "addedAt": 1789480560000,
+    "lastUpdated": 1789480560000
+  },
+  {
+    "name": "spotlight-button",
+    "slug": "spotlight-button",
+    "title": "Spotlight Button",
+    "description": "An orbiting-halo button component for hero CTAs, product actions, pricing sections, waitlist prompts, and premium landing pages where the primary action should feel lit, focused, and ready to press.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "SpotlightButton",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/spotlight-button.jpg",
+    "videoUrl": "spotlight-button.mp4",
+    "installCommand": "npx aio-ui add spotlight-button",
+    "previewUrl": null,
+    "orderRank": "0|07vi05:",
+    "addedAt": 1789557420000,
+    "lastUpdated": 1789557420000
+  },
+  {
+    "name": "donut-particles",
+    "slug": "donut-particles",
+    "title": "Donut Particles",
+    "description": "Turn particles into a sculptural WebGL centerpiece for bold hero sections that need presence before the first scroll.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "DonutParticles",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/donut-particles.jpg",
+    "videoUrl": "donut-particles.mp4",
+    "installCommand": "npx aio-ui add donut-particles",
+    "previewUrl": "/donut-particles",
+    "orderRank": "0|090006:",
+    "addedAt": 1784592000000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "liquid-glass-cursor",
+    "slug": "liquid-glass-cursor",
+    "title": "Liquid Glass Cursor",
+    "description": "A premium cursor lens effect that bends the page surface under the pointer for agency homepages, portfolios, and launch pages.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "motion"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "LiquidGlassCursor",
+    "version": "2.1.0",
+    "coverImage": "/images/effects/liquid-glass-cursor.jpg",
+    "videoUrl": "liquid-glass-cursor.mp4",
+    "installCommand": "npx aio-ui add liquid-glass-cursor",
+    "previewUrl": "/liquid-glass-cursor",
+    "orderRank": "0|0b9007:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "globe",
+    "slug": "globe",
+    "title": "Globe",
+    "description": "An interactive map-and-globe component for SaaS, fintech, logistics, travel, infrastructure, AI, cybersecurity, and global product pages where location data should feel spatial, connected, and alive.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react",
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "Globe",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/globe.jpg",
+    "videoUrl": "globe.mp4",
+    "installCommand": "npx aio-ui add globe",
+    "previewUrl": "/globe",
+    "orderRank": "0|0bj4i7:",
+    "addedAt": 1789644180000,
+    "lastUpdated": 1789644180000
+  },
+  {
+    "name": "displacement-navbar",
+    "slug": "displacement-navbar",
+    "title": "Displacement Navbar",
+    "description": "An animated navigation component for portfolios, agency websites, product ecosystems, creative studios, and brand-led interfaces where the menu should feel spatial, editorial, and deliberate.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "DisplacementNavbar",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/displacement-navbar.jpg",
+    "videoUrl": "displacement-navbar.mp4",
+    "installCommand": "npx aio-ui add displacement-navbar",
+    "previewUrl": null,
+    "orderRank": "0|0bt907:",
+    "addedAt": 1789450680000,
+    "lastUpdated": 1789450680000
+  },
+  {
+    "name": "unfold-navbar",
+    "slug": "unfold-navbar",
+    "title": "Unfold Navbar",
+    "description": "An animated navigation component for portfolios, agency websites, SaaS landing pages, product microsites, and brand-led interfaces where the menu should feel like part of the experience, not a default browser afterthought.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "UnfoldNavbar",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/unfold-navbar.jpg",
+    "videoUrl": "unfold-navbar.mp4",
+    "installCommand": "npx aio-ui add unfold-navbar",
+    "previewUrl": null,
+    "orderRank": "0|0cdi08:",
+    "addedAt": 1789388340000,
+    "lastUpdated": 1789388400000
+  },
+  {
+    "name": "morphing-dock",
+    "slug": "morphing-dock",
+    "title": "Morphing Dock",
+    "description": "A floating dock navigation component for portfolios, agency websites, SaaS pages, product microsites, and brand-led interfaces where navigation should stay compact until the user asks for more.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "MorphingDock",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/morphing-dock.jpg",
+    "videoUrl": "morphing-dock.mp4",
+    "installCommand": "npx aio-ui add morphing-dock",
+    "previewUrl": null,
+    "orderRank": "0|0cxr08:",
+    "addedAt": 1789389480000,
+    "lastUpdated": 1789389480000
+  },
+  {
+    "name": "file-encryption",
+    "slug": "file-encryption",
+    "title": "File Encryption",
+    "description": "A full-screen \"CARD VAULT\" scene where an auto-scrolling, draggable marquee of credit cards passes through a central WebGL laser beam that splits each card into its plain face and a scrambling ASCII \"encrypted\" face, with particles spraying from the beam.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "FileEncryption",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/file-encryption.jpg",
+    "videoUrl": "file-encryption.mp4",
+    "installCommand": "npx aio-ui add file-encryption",
+    "previewUrl": "/file-encryption",
+    "orderRank": "0|0di009:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "perspective-shift-menu",
+    "slug": "perspective-shift-menu",
+    "title": "Perspective Shift Menu",
+    "description": "A cinematic navigation component for portfolios, studio websites, product launches, campaign pages, and brand-led interfaces where opening the menu should feel like entering a separate navigation layer.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "PerspectiveShiftMenu",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/perspective-shift-menu.jpg",
+    "videoUrl": "perspective-shift-menu.mp4",
+    "installCommand": "npx aio-ui add perspective-shift-menu",
+    "previewUrl": null,
+    "orderRank": "0|0ds4i9:",
+    "addedAt": 1789558680000,
+    "lastUpdated": 1789558680000
+  },
+  {
+    "name": "elastic-accordion",
+    "slug": "elastic-accordion",
+    "title": "Elastic Accordion",
+    "description": "A button-controlled accordion component for FAQ sections, pricing objections, feature explanations, product proof, service pages, and help content where answers should expand cleanly without feeling stiff.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ElasticAccordion",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/elastic-accordion.jpg",
+    "videoUrl": "elastic-accordion.mp4",
+    "installCommand": "npx aio-ui add elastic-accordion",
+    "previewUrl": null,
+    "orderRank": "0|0e2909:",
+    "addedAt": 1789044675619,
+    "lastUpdated": 1789044660000
+  },
+  {
+    "name": "noise-ripple-cursor",
+    "slug": "noise-ripple-cursor",
+    "title": "Noise Ripple Cursor",
+    "description": "A cursor distortion effect that sends subtle noise ripples from the pointer for experimental, AI, cyber, and technical brand pages.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "NoiseRippleCursor",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/noise-ripple-cursor.jpg",
+    "videoUrl": "noise-ripple-cursor.mp4",
+    "installCommand": "npx aio-ui add noise-ripple-cursor",
+    "previewUrl": "/cursors/noiseripple",
+    "orderRank": "0|0emi09:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "horizontal-feature-reveal",
+    "slug": "horizontal-feature-reveal",
+    "title": "Horizontal Feature Reveal",
+    "description": "A horizontal feature reveal scroll animation that moves visitors sideways through chaptered content while they continue scrolling vertically.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "HorizontalFeatureReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/horizontal-feature-reveal.jpg",
+    "videoUrl": "horizontal-feature-reveal.mp4",
+    "installCommand": "npx aio-ui add horizontal-feature-reveal",
+    "previewUrl": "/horizontal-feature-reveal",
+    "orderRank": "0|0ewmi9:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "spider-particles",
+    "slug": "spider-particles",
+    "title": "Spider Particles Background",
+    "description": "A full-screen interactive particle section where dots on a fixed grid light up only within a spotlight around the cursor, and web lines connect the cursor to every nearby dot.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "SpiderParticles",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/spider-particles.jpg",
+    "videoUrl": "spider-particles.mp4",
+    "installCommand": "npx aio-ui add spider-particles",
+    "previewUrl": "/spider-particles",
+    "orderRank": "0|0f6r09:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "fractal-glass",
+    "slug": "fractal-glass",
+    "title": "Fractal Glass",
+    "description": "A premium WebGL refraction effect that splits the hero surface into shifting glass-like facets for brand launches and portfolio pages.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "FractalGlass",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/fractal-glass.jpg",
+    "videoUrl": "fractal-glass.mp4",
+    "installCommand": "npx aio-ui add fractal-glass",
+    "previewUrl": "/webgl/fractal-glass",
+    "orderRank": "0|0fr00a:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "aperture-transition",
+    "slug": "aperture-transition",
+    "title": "Aperture Transition",
+    "description": "A lens-style page transition that shrinks the current route into frame and wipes the next one open from the edge for photography, portfolio, film, and visual brand sites.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "ApertureTransition",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/aperture-transition.jpg",
+    "videoUrl": "aperture-transition.mp4",
+    "installCommand": "npx aio-ui add aperture-transition",
+    "previewUrl": null,
+    "orderRank": "0|0g14ia:",
+    "addedAt": 1786542383302,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "lines-loader",
+    "slug": "lines-loader",
+    "title": "Lines Loader",
+    "description": "A restrained line-based loader for short indeterminate waits, route latency, data loading, and lightweight product states.",
+    "category": "loaders",
+    "categories": [
+      "loaders"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "LinesLoader",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/lines-loader.jpg",
+    "videoUrl": "lines-loader.mp4",
+    "installCommand": "npx aio-ui add lines-loader",
+    "previewUrl": "/loaders/lines-loading",
+    "orderRank": "0|0gb90a:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "hyperiux-glitter",
+    "slug": "hyperiux-glitter",
+    "title": "Hyperiux Glitter",
+    "description": "Add a premium shimmer layer to brand heroes and launch sections, giving the page a polished visual surface without burying the message.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "@react-three/postprocessing",
+      "postprocessing"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "HyperiuxGlitter",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/hyperiux-glitter.jpg",
+    "videoUrl": "hyperiux-glitter",
+    "installCommand": "npx aio-ui add hyperiux-glitter",
+    "previewUrl": "/hyperiux-glitter",
+    "orderRank": "0|0gvi0b:",
+    "addedAt": 1784592000000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "arrow-fill-button",
+    "slug": "arrow-fill-button",
+    "title": "Arrow Fill Button",
+    "description": "A directional CTA button where the arrow and fill animation reinforce click intent without delaying the action.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "ArrowFillButton",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/arrow-fill-button.jpg",
+    "videoUrl": "arrow-fill-button.mp4",
+    "installCommand": "npx aio-ui add arrow-fill-button",
+    "previewUrl": "/buttons/arrow-fill-button",
+    "orderRank": "0|0h5mib:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "expanding-navbar",
+    "slug": "expanding-navbar",
+    "title": "Expanding Navbar",
+    "description": "A compact navigation component that expands only when needed for link-dense marketing pages, product sites, and mobile-friendly menus.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "ExpandingNavbar",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/expanding-navbar.jpg",
+    "videoUrl": "expanding-navbar.mp4",
+    "installCommand": "npx aio-ui add expanding-navbar",
+    "previewUrl": "/expanding-navbar",
+    "orderRank": "0|0haorb:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "strip-slider",
+    "slug": "strip-slider",
+    "title": "Strip Slider",
+    "description": "A full-screen WebGL gallery of thin image strips where one strip at a time expands with a displacement ripple as you hover, scroll the wheel, swipe, or press the arrow keys.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "StripSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/strip-slider.jpg",
+    "videoUrl": "strip-slider.mp4",
+    "installCommand": "npx aio-ui add strip-slider",
+    "previewUrl": "/strip-slider",
+    "orderRank": "0|0hfr0b:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "dither-canvas",
+    "slug": "dither-canvas",
+    "title": "Dither Canvas",
+    "description": "A grainy canvas background that adds computational texture behind hero copy, product sections, and technical brand moments.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas-shader"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "DitherCanvas",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/dither-canvas.jpg",
+    "videoUrl": "dither-canvas.mp4",
+    "installCommand": "npx aio-ui add dither-canvas",
+    "previewUrl": "/dither-canvas",
+    "orderRank": "0|0hia4t:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "pixel-bloom",
+    "slug": "pixel-bloom",
+    "title": "Pixel Bloom Cursor",
+    "description": "A digital cursor trail effect where pixel particles bloom from the pointer path for technical launches and proof-of-craft hero sections.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "PixelBloom",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/pixel-bloom.jpg",
+    "videoUrl": "pixel-bloom.mp4",
+    "installCommand": "npx aio-ui add pixel-bloom",
+    "previewUrl": "/cursors/pixel-bloom",
+    "orderRank": "0|0hkt9b:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "grid-tunnel",
+    "slug": "grid-tunnel",
+    "title": "Grid Tunnel",
+    "description": "A scroll-driven WebGL tunnel effect that moves the viewer through an endless, image-lined vanishing-point grid for technical launches and portfolio heroes.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/drei",
+      "@react-three/fiber"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "GridTunnel",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/grid-tunnel.jpg",
+    "videoUrl": "grid-tunnel.mp4",
+    "installCommand": "npx aio-ui add grid-tunnel",
+    "previewUrl": "/grid-tunnel",
+    "orderRank": "0|0hpvib:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "colorful-cursor-aura",
+    "slug": "colorful-cursor-aura",
+    "title": "Colorful Cursor Aura",
+    "description": "A headline cursor effect where three rings of color follow the pointer inside the letters of large text, without hiding controls or page content.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ColorfulCursorAura",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/colorful-cursor-aura.jpg",
+    "videoUrl": "colorful-cursor-aura.mp4",
+    "installCommand": "npx aio-ui add colorful-cursor-aura",
+    "previewUrl": "/colorful-cursor-aura",
+    "orderRank": "0|0hsemt:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "hero-banner-animated",
+    "slug": "hero-banner-animated",
+    "title": "Hero Banner Animated",
+    "description": "A layered WebGL hero banner that gives launch pages, brand debuts, and portfolio first screens a crafted animated opening.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Three.js",
+      "Motion",
+      "lucide-react",
+      "postprocessing",
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "HeroBannerAnimated",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/hero-banner-animated.jpg",
+    "videoUrl": "hero-banner-animated.mp4",
+    "installCommand": "npx aio-ui add hero-banner-animated",
+    "previewUrl": "/hero-banner-animated",
+    "orderRank": "0|0huxrb:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "side-navbar",
+    "slug": "side-navbar",
+    "title": "Side Navbar",
+    "description": "A hamburger-triggered side navigation panel with primary links, contact details, and social routes for compact brand and portfolio navigation.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "SideNavbar",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/side-navbar.jpg",
+    "videoUrl": "side-navbar.mp4",
+    "installCommand": "npx aio-ui add side-navbar",
+    "previewUrl": null,
+    "orderRank": "0|0hvkjf:",
+    "addedAt": 1786542444102,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "phantom-image-trail",
+    "slug": "phantom-image-trail",
+    "title": "Phantom Image Trail",
+    "description": "A fading image trail cursor effect where ghosted visuals follow the pointer and dissolve across the page.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "PhantomImageTrail",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/phantom-image-trail.jpg",
+    "videoUrl": "phantom-image-trail.mp4",
+    "installCommand": "npx aio-ui add phantom-image-trail",
+    "previewUrl": "/phantom-image-trail",
+    "orderRank": "0|0hw7bk:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "rotation-slider",
+    "slug": "rotation-slider",
+    "title": "Rotation Slider",
+    "description": "A lightweight slider that uses angled rotation between slides for campaign visuals, product shots, and energetic visual sequences.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "RotationSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/rotation-slider.jpg",
+    "videoUrl": "rotation-slider.mp4",
+    "installCommand": "npx aio-ui add rotation-slider",
+    "previewUrl": "/rotation-slider",
+    "orderRank": "0|0hwu3o:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "curved-plane",
+    "slug": "curved-plane",
+    "title": "Curved Plane",
+    "description": "A WebGL image carousel effect whose planes bend with drag and scroll speed, adding subtle spatial depth to a looping row or columns of images.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "CurvedPlane",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/curved-plane.jpg",
+    "videoUrl": "curved-plane.mp4",
+    "installCommand": "npx aio-ui add curved-plane",
+    "previewUrl": "/curved-plane",
+    "orderRank": "0|0hxgvt:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "dot-transition",
+    "slug": "dot-transition",
+    "title": "Dot Transition",
+    "description": "A dot-matrix text animation for logo reveals, technical intros, loading-adjacent moments, and digital brand sections where typography should feel constructed from a grid.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "DotTransition",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/dot-transition.jpg",
+    "videoUrl": "dot-transition.mp4",
+    "installCommand": "npx aio-ui add dot-transition",
+    "previewUrl": null,
+    "orderRank": "0|0hy3nx:",
+    "addedAt": 1787310970011,
+    "lastUpdated": 1793613041000
+  },
+  {
+    "name": "3d-portfolio-slider",
+    "slug": "3d-portfolio-slider",
+    "title": "3D Portfolio Slider",
+    "description": "A spatial portfolio slider that gives selected projects depth, movement, and presence as users scroll through the page.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "PortfolioSlider3D",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/3d-portfolio-slider.jpg",
+    "videoUrl": "3d-portfolio-slider.mp4",
+    "installCommand": "npx aio-ui add 3d-portfolio-slider",
+    "previewUrl": "/3d-portfolio-slider",
+    "orderRank": "0|0hyqg2:",
+    "addedAt": 1780566900000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "magnetic-image-trail",
+    "slug": "magnetic-image-trail",
+    "title": "Magnetic Image Trail",
+    "description": "An image trail cursor effect that pulls project visuals toward pointer movement for portfolios, studio pages, and work indexes.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "MagneticImageTrail",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/magnetic-image-trail.jpg",
+    "videoUrl": "magnetic-image-trail.mp4",
+    "installCommand": "npx aio-ui add magnetic-image-trail",
+    "previewUrl": "/magnetic-image-trail",
+    "orderRank": "0|0hz1u4:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "milky-way",
+    "slug": "milky-way",
+    "title": "Milky Way",
+    "description": "A WebGL starfield background that adds scale and atmospheric depth to AI, space-adjacent, developer-tool, and premium brand heroes.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "GSAP",
+      "Lucide-react",
+      "postprocessing",
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "gsap",
+      "lucide-react",
+      "postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "MilkyWay",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/milky-way.jpg",
+    "videoUrl": "milkyway",
+    "installCommand": "npx aio-ui add milky-way",
+    "previewUrl": "/milky-way",
+    "orderRank": "0|0hzd87:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "grid-lift",
+    "slug": "grid-lift",
+    "title": "Grid Lift",
+    "description": "A structured Canvas 2D grid effect that raises a technical surface into subtle depth for AI, developer-tool, and product hero sections.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "GridLift",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/grid-lift.jpg",
+    "videoUrl": "grid-lift.mp4",
+    "installCommand": "npx aio-ui add grid-lift",
+    "previewUrl": "/webgl/grid-lift",
+    "orderRank": "0|0hzix8:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "char-stagger-primary-button",
+    "slug": "char-stagger-primary-button",
+    "title": "Character Stagger Primary Button",
+    "description": "A primary CTA button with controlled character-stagger motion for hero sections, launch pages, and conversion-focused actions.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "CharStaggerPrimaryButton",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/char-stagger-primary-button.jpg",
+    "videoUrl": "char-stagger-primary-button.mp4",
+    "installCommand": "npx aio-ui add char-stagger-primary-button",
+    "previewUrl": "/buttons/char-stagger-primary-button",
+    "orderRank": "0|0hzlrq:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "hover-slider",
+    "slug": "hover-slider",
+    "title": "Hover Slider",
+    "description": "A project list where hovering a row slides a curved Three.js image stack to that row's preview, with tap-to-preview on smaller screens.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "HoverSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/hover-slider.jpg",
+    "videoUrl": "hover-slider.mp4",
+    "installCommand": "npx aio-ui add hover-slider",
+    "previewUrl": "/hover-slider",
+    "orderRank": "0|0hzom9:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "interactive-blur-reveal",
+    "slug": "interactive-blur-reveal",
+    "title": "Interactive Blur Reveal",
+    "description": "A WebGL reveal effect that sharpens imagery through pointer or touch exploration for image-led heroes and campaign visuals.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "WebGL Shader"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "InteractiveBlurReveal",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/interactive-blur-reveal.jpg",
+    "videoUrl": "interactive-blur-reveal.mp4",
+    "installCommand": "npx aio-ui add interactive-blur-reveal",
+    "previewUrl": "/webgl/interactive-blur-reveal",
+    "orderRank": "0|0hzuba:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "colliding-models",
+    "slug": "colliding-models",
+    "title": "Colliding Models",
+    "description": "Let 3D objects move, collide, and react inside a WebGL scene so the page feels kinetic instead of merely decorated.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "@react-three/rapier",
+      "@react-three/postprocessing",
+      "postprocessing",
+      "maath"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "@react-three/rapier",
+      "maath",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "CollidingModels",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/colliding-models.jpg",
+    "videoUrl": "colliding-models.mp4",
+    "installCommand": "npx aio-ui add colliding-models",
+    "previewUrl": "/colliding-models",
+    "orderRank": "0|0i000c:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "progressive-bloom-valley",
+    "slug": "progressive-bloom-valley",
+    "title": "Progressive Bloom Valley",
+    "description": "A WebGL hero effect with bloom, depth, and atmosphere for premium AI launches, product pages, and creative portfolio openings.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "postprocessing",
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "postprocessing",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "ProgressiveBloomValley",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/progressive-bloom-valley.jpg",
+    "videoUrl": "progressive-bloom-valley.mp4",
+    "installCommand": "npx aio-ui add progressive-bloom-valley",
+    "previewUrl": "/webgl/progressive-bloom-valley",
+    "orderRank": "0|0r000i:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "dotted-grid",
+    "slug": "dotted-grid",
+    "title": "Dotted Grid Background",
+    "description": "A lightweight dotted grid background that gives SaaS, AI, developer-tool, and technical landing pages a clean structural layer.",
+    "category": "backgrounds",
+    "categories": [
+      "backgrounds"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "DottedGrid",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/dotted-grid.jpg",
+    "videoUrl": "dotted-grid.mp4",
+    "installCommand": "npx aio-ui add dotted-grid",
+    "previewUrl": "/dotted-grid",
+    "orderRank": "0|0t900j:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "draggable-canvas",
+    "slug": "draggable-canvas",
+    "title": "Draggable Canvas",
+    "description": "Six draggable Canvas 2D windows that each show a different slice of the same looping video, thrown around the screen with GSAP Draggable and Inertia.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "DraggableCanvas",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/draggable-canvas.jpg",
+    "videoUrl": "draggable-canvas.mp4",
+    "installCommand": "npx aio-ui add draggable-canvas",
+    "previewUrl": "/webgl/draggable-canvas",
+    "orderRank": "0|0vi00l:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "scramble-link-button",
+    "slug": "scramble-link-button",
+    "title": "Scramble Link Button",
+    "description": "A technical link button effect where text briefly scrambles before resolving for AI, cyber, and developer-tool CTAs.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "ScrambleLinkButton",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/scramble-link-button.jpg",
+    "videoUrl": "scramble-link-button.mp4",
+    "installCommand": "npx aio-ui add scramble-link-button",
+    "previewUrl": "/buttons/scramble-link-button",
+    "orderRank": "0|0w290l:",
+    "addedAt": 1783555200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "numeric-tunnel",
+    "slug": "numeric-tunnel",
+    "title": "Numeric Tunnel Loader",
+    "description": "A numeric intro loader that counts from 0 to 100 on a timer through a tunnel of WebGL digits, then warps away to reveal the content underneath.",
+    "category": "loaders",
+    "categories": [
+      "loaders"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP ",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "Three.js"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "gsap",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "NumericTunnel",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/numeric-tunnel.jpg",
+    "videoUrl": "numeric-tunnel.mp4",
+    "installCommand": "npx aio-ui add numeric-tunnel",
+    "previewUrl": "/loaders/numeric-tunnel",
+    "orderRank": "0|0wmi0l:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "book-flip",
+    "slug": "book-flip",
+    "title": "Book Flip",
+    "description": "Present stories, portfolios, or lookbooks as a tactile page-turn experience where each screen feels like part of a designed object.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/drei",
+      "maath"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "maath",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "BookFlip",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/book-flip.jpg",
+    "videoUrl": "book-flip.mp4",
+    "installCommand": "npx aio-ui add book-flip",
+    "previewUrl": "/book-flip",
+    "orderRank": "0|0xr00m:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "mouse-pixelation",
+    "slug": "mouse-pixelation",
+    "title": "Mouse Pixelation",
+    "description": "A pointer-led WebGL pixelation effect that reveals image detail through cursor movement for portfolios, campaigns, and technical hero surfaces.",
+    "category": "webgl-effects",
+    "categories": [
+      "webgl-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/fiber",
+      "@react-three/postprocessing",
+      "gsap",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "MousePixelation",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/mouse-pixelation.jpg",
+    "videoUrl": "mouse-pixelation.mp4",
+    "installCommand": "npx aio-ui add mouse-pixelation",
+    "previewUrl": "/mouse-pixelation",
+    "orderRank": "0|0yvi0n:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "rope-cursor",
+    "slug": "rope-cursor",
+    "title": "Rope Cursor",
+    "description": "An elastic cursor effect that draws a delayed rope-like line behind the pointer for playful, high-craft desktop experiences.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "svg-path"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "RopeCursor",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/rope-cursor.jpg",
+    "videoUrl": "rope-cursor.mp4",
+    "installCommand": "npx aio-ui add rope-cursor",
+    "previewUrl": "/cursors/rope",
+    "orderRank": "0|0zfr0n:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "svg-brush-transition",
+    "slug": "svg-brush-transition",
+    "title": "SVG Brush Transition",
+    "description": "Guide route changes with drawn SVG linework, giving illustrated and editorial sites a crafted transition between pages.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "SVGBrushTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/svg-brush-transition.jpg",
+    "videoUrl": "svg-brush-transition",
+    "installCommand": "npx aio-ui add svg-brush-transition",
+    "previewUrl": "/svg-brush-transition",
+    "orderRank": "0|0zkt9n:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "cursor-move",
+    "slug": "cursor-move",
+    "title": "Cursor Move",
+    "description": "Make the page respond to pointer position with animated text, coordinates, or visual feedback that feels reactive without taking over.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "mouse-tracking"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "CursorMove",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/cursor-move.jpg",
+    "videoUrl": "cursor-move.mp4",
+    "installCommand": "npx aio-ui add cursor-move",
+    "previewUrl": null,
+    "orderRank": "0|0zpvin:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "full-screen-crosshair",
+    "slug": "full-screen-crosshair",
+    "title": "Full Screen Crosshair",
+    "description": "Turn pointer movement into a precise viewport-wide tracking layer for technical, cyber, and experimental desktop experiences.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "mouse-tracking"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "FullScreenCrosshair",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/full-screen-crosshair.jpg",
+    "videoUrl": "full-screen-crosshair.mp4",
+    "installCommand": "npx aio-ui add full-screen-crosshair",
+    "previewUrl": "/full-screen-crosshair",
+    "orderRank": "0|0zuxrn:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "butterfly-trail-cursor",
+    "slug": "butterfly-trail-cursor",
+    "title": "Butterfly Trail Cursor",
+    "description": "A playful cursor trail effect that leaves butterfly-like forms behind the pointer for creative, retail, culture, and campaign pages.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber",
+      "@react-three/drei"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "ButterflyTrailCursor",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/butterfly-trail-cursor.jpg",
+    "videoUrl": "butterfly-trail-cursor.mp4",
+    "installCommand": "npx aio-ui add butterfly-trail-cursor",
+    "previewUrl": null,
+    "orderRank": "0|0zxgw5:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "sweep-lift-transition",
+    "slug": "sweep-lift-transition",
+    "title": "Sweep Lift Transition",
+    "description": "A full-screen transition that softens the current view, lifts a new state into place, and makes the change feel deliberate without turning it into a loading screen.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "SweepLiftTransition",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/sweep-lift-transition.jpg",
+    "videoUrl": "sweep-lift-transition.mp4",
+    "installCommand": "npx aio-ui add sweep-lift-transition",
+    "previewUrl": null,
+    "orderRank": "0|0zxsa7:",
+    "addedAt": 1786542463651,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-toggle",
+    "slug": "animated-toggle",
+    "title": "Animated Toggle",
+    "description": "A set of three animated icon toggle buttons, a chevron flip, a cross, and a plus-to-minus, whose box switches between inactive and active colors.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "AnimatedToggle",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-toggle.jpg",
+    "videoUrl": "animated-toggle.mp4",
+    "installCommand": "npx aio-ui add animated-toggle",
+    "previewUrl": "/buttons/animated-toggle",
+    "orderRank": "0|0zy3o9:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "inertia-img",
+    "slug": "inertia-img",
+    "title": "Inertia Image",
+    "description": "A weighted image-grid hover effect where each image is nudged in the pointer's direction of travel, then settles back with inertia.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "InertiaImage",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/inertia-img.jpg",
+    "videoUrl": "inertia-img.mp4",
+    "installCommand": "npx aio-ui add inertia-img",
+    "previewUrl": "/inertia-img",
+    "orderRank": "0|0zyqge:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "character-trail",
+    "slug": "character-trail",
+    "title": "Character Trail",
+    "description": "A typographic cursor trail effect that turns pointer movement into a stream of characters for editorial, portfolio, and developer-tool pages.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Vanilla JS"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "CharacterTrail",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/character-trail.jpg",
+    "videoUrl": "character-trail.mp4",
+    "installCommand": "npx aio-ui add character-trail",
+    "previewUrl": "/character-trail",
+    "orderRank": "0|0zzd8j:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "pixelated-image-effect",
+    "slug": "pixelated-image-effect",
+    "title": "Pixelated Image Effect",
+    "description": "A pointer-driven image effect that sets how pixelated the whole image is from the pointer's horizontal position, from clear at the left edge to blocky at the right, for digital, retro, gaming, and experimental interfaces.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "SVG Filter"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "PixelatedImageEffect",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/pixelated-image-effect.jpg",
+    "videoUrl": "pixelated-image-effect.mp4",
+    "installCommand": "npx aio-ui add pixelated-image-effect",
+    "previewUrl": "/pixelated-image-effect",
+    "orderRank": "0|0zzoml:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "dot-fill-button",
+    "slug": "dot-fill-button",
+    "title": "Dot Fill Button",
+    "description": "A compact animated button where a dot expands into a fill state for card actions, graphic CTAs, and branded interfaces.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "DotFillBtn",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/dot-fill-button.jpg",
+    "videoUrl": "dot-fill-button.mp4",
+    "installCommand": "npx aio-ui add dot-fill-button",
+    "previewUrl": "/buttons/dot-fill-button",
+    "orderRank": "0|0zzrh3:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "fish-eye",
+    "slug": "fish-eye",
+    "title": "Fish Eye Cursor",
+    "description": "A WebGPU image effect that draws a single built-in photograph on a Three.js plane and bulges it like a fish-eye lens around the pointer while the cursor is over it, easing back to flat when the cursor leaves.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/drei",
+      "@react-three/fiber"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "FishEye",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/fish-eye.jpg",
+    "videoUrl": "fish-eye.mp4",
+    "installCommand": "npx aio-ui add fish-eye",
+    "previewUrl": "/cursors/fish-eye",
+    "orderRank": "0|0zzubm:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "coffee-bean-cursor",
+    "slug": "coffee-bean-cursor",
+    "title": "Coffee Bean Cursor",
+    "description": "A branded 3D object effect where a stream of coffee beans scatters and swirls away from the pointer, for food, retail, hospitality, and campaign-led websites.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/drei",
+      "@react-three/fiber"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@react-three/drei",
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "CoffeeBeanCursor",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/coffee-bean-cursor.jpg",
+    "videoUrl": "coffee-bean-cursor.mp4",
+    "installCommand": "npx aio-ui add coffee-bean-cursor",
+    "previewUrl": "/cursors/coffee",
+    "orderRank": "0|0zzx65:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "interactive-arrows",
+    "slug": "interactive-arrows",
+    "title": "Interactive Arrows",
+    "description": "A pointer-reactive arrow effect that responds to cursor direction for guided galleries, campaign sections, and playful browsing moments.",
+    "category": "cursor-effects",
+    "categories": [
+      "cursor-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "InteractiveArrows",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/interactive-arrows.jpg",
+    "videoUrl": "interactive-arrows.mp4",
+    "installCommand": "npx aio-ui add interactive-arrows",
+    "previewUrl": "/interactive-arrows",
+    "orderRank": "0|0zzyle:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "depth-shift-transition",
+    "slug": "depth-shift-transition",
+    "title": "Depth Shift Transition",
+    "description": "A layered route transition that shifts pages with offset, rotation and scale, giving portfolios and brand sites a spatial handoff without a full 3D scene.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "DepthShiftTransition",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/depth-shift-transition.jpg",
+    "videoUrl": "depth-shift-transition.mp4",
+    "installCommand": "npx aio-ui add depth-shift-transition",
+    "previewUrl": null,
+    "orderRank": "0|0zzyy7:",
+    "addedAt": 1786542405852,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "stack-loader",
+    "slug": "stack-loader",
+    "title": "Stack Loader",
+    "description": "A stacked-panel loader that covers real route, asset, upload, or WebGL waits with a timed branded intro that fires onComplete when it finishes.",
+    "category": "loaders",
+    "categories": [
+      "loaders"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "StackLoader",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/stack-loader.jpg",
+    "videoUrl": "stack-loader.mp4",
+    "installCommand": "npx aio-ui add stack-loader",
+    "previewUrl": "/loaders/stack-loader",
+    "orderRank": "0|0zzzb1:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "char-stagger-button",
+    "slug": "char-stagger-button",
+    "title": "Character Stagger Button",
+    "description": "A typographic button effect where characters lift or stagger on interaction for polished secondary links and CTAs.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "CharStaggerButton",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/char-stagger-button.jpg",
+    "videoUrl": "char-stagger-button.mp4",
+    "installCommand": "npx aio-ui add char-stagger-button",
+    "previewUrl": "/buttons/char-stagger-button",
+    "orderRank": "0|100014:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "helix-slider",
+    "slug": "helix-slider",
+    "title": "Helix Slider",
+    "description": "A Three.js-powered image slider for portfolios, campaign pages, visual archives, product showcases, and experimental landing pages where cards should move through space instead of sitting in a flat row.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "@react-three/fiber"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@react-three/fiber",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "HelixSlider",
+    "version": "1.2.0",
+    "coverImage": "/images/effects/helix-slider.jpg",
+    "videoUrl": "helix-slider.mp4",
+    "installCommand": "npx aio-ui add helix-slider",
+    "previewUrl": "/helix-slider",
+    "orderRank": "0|100018:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1789040958236
+  },
+  {
+    "name": "link-button",
+    "slug": "link-button",
+    "title": "Link Button",
+    "description": "A lightweight animated link button for navigation, secondary actions, and product pages that need subtle interaction feedback.",
+    "category": "buttons",
+    "categories": [
+      "buttons"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "LinkButton",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/link-button.jpg",
+    "videoUrl": "link-button.mp4",
+    "installCommand": "npx aio-ui add link-button",
+    "previewUrl": "/buttons/link-button",
+    "orderRank": "0|10001c:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "blur-text",
+    "slug": "blur-text",
+    "title": "Blur Text",
+    "description": "A soft text reveal animation that brings headlines, section intros, and short claims into focus with a calm blur-in effect.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "Motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "BlurText",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/blur-text.jpg",
+    "videoUrl": "blur-text.mp4",
+    "installCommand": "npx aio-ui add blur-text",
+    "previewUrl": "/blur-text-reveal",
+    "orderRank": "0|100020:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "immersive-full-screen-nav",
+    "slug": "immersive-full-screen-nav",
+    "title": "Immersive Full-Screen Navigation",
+    "description": "A full-screen navigation overlay for portfolio, agency, and brand websites where opening the menu becomes a designed brand moment.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ImmersiveFullscreenNav",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/immersive-full-screen-nav.jpg",
+    "videoUrl": "immersive-fullscreen-nav",
+    "installCommand": "npx aio-ui add immersive-full-screen-nav",
+    "previewUrl": "/navigation/immersive-full-screen-nav",
+    "orderRank": "0|10002g:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "glowing-text",
+    "slug": "glowing-text",
+    "title": "Glowing Text",
+    "description": "A sequential glow text animation for technical intros, product-status messages, AI interfaces, security pages, and premium landing sections where copy should feel like it is being transmitted, verified, or unlocked.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "GlowingText",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/glowing-text.jpg",
+    "videoUrl": "glowing-text.mp4",
+    "installCommand": "npx aio-ui add glowing-text",
+    "previewUrl": null,
+    "orderRank": "0|10002w:",
+    "addedAt": 1786971844153,
+    "lastUpdated": 1787060814835
+  },
+  {
+    "name": "radial-slice-transition",
+    "slug": "radial-slice-transition",
+    "title": "Radial Slice Transition",
+    "description": "Cut between routes with circular slices, giving brand and campaign navigation a sharp graphic handoff without manufacturing delay.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "RadialSliceTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/radial-slice-transition.jpg",
+    "videoUrl": "radial-slice-transition.mp4",
+    "installCommand": "npx aio-ui add radial-slice-transition",
+    "previewUrl": "/radial-slice-transition",
+    "orderRank": "0|100034:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "depth-card-stack",
+    "slug": "depth-card-stack",
+    "title": "Depth Card Stack",
+    "description": "A 3D card carousel that fans ten membership-style cards into a layered stack, swings the front card away on each change, autoplays every five seconds, and tilts the front card towards the cursor.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "DepthCardStack",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/depth-card-stack.jpg",
+    "videoUrl": "depth-card-stack.mp4",
+    "installCommand": "npx aio-ui add depth-card-stack",
+    "previewUrl": "/depth-card-stack",
+    "orderRank": "0|10003c:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "pixel-text-fill",
+    "slug": "pixel-text-fill",
+    "title": "Pixel Text Fill",
+    "description": "A scroll-driven text animation for multi-line headlines and brand statements where dim text fills character by character, led by a dithered pixel edge, while the full sentence remains readable.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "PixelTextFill",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/pixel-text-fill.jpg",
+    "videoUrl": "pixel-text-fill.mp4",
+    "installCommand": "npx aio-ui add pixel-text-fill",
+    "previewUrl": null,
+    "orderRank": "0|100048:",
+    "addedAt": 1786946848880,
+    "lastUpdated": 1787060835694
+  },
+  {
+    "name": "text-fill-animation",
+    "slug": "text-fill-animation",
+    "title": "Text Fill Animation",
+    "description": "A text fill animation that adds visual emphasis to short phrases, metrics, proof points, and high-impact statements.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "TextFillAnimation",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/text-fill-animation.jpg",
+    "videoUrl": "text-fill-animation.mp4",
+    "installCommand": "npx aio-ui add text-fill-animation",
+    "previewUrl": "/text-fill-animation",
+    "orderRank": "0|100054:",
+    "addedAt": 1783555200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "scroll-stack",
+    "slug": "scroll-stack",
+    "title": "Scroll Stack",
+    "description": "A pinned scroll animation that turns product tours, feature walkthroughs, and chaptered sections into a paced stacked sequence.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ScrollStack",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/scroll-stack.jpg",
+    "videoUrl": "scroll-stack.mp4",
+    "installCommand": "npx aio-ui add scroll-stack",
+    "previewUrl": "/stacked-card",
+    "orderRank": "0|10005k:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "elevate-navbar",
+    "slug": "elevate-navbar",
+    "title": "Elevate Navbar",
+    "description": "A responsive navbar with animated dropdowns, text-swap hover effects, and a collapsible mobile menu.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "ElevateNavbar",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/elevate-navbar.jpg",
+    "videoUrl": "elevate-navbar.mp4",
+    "installCommand": "npx aio-ui add elevate-navbar",
+    "previewUrl": "/navigation/elevate-navbar",
+    "orderRank": "0|100060:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "depth-flip-text",
+    "slug": "depth-flip-text",
+    "title": "Depth Flip Text",
+    "description": "A phrase-level text animation for hero headlines, product claims, campaign lines, and brand statements where the message needs motion without becoming a full carousel.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "DepthFlipText",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/depth-flip-text.jpg",
+    "videoUrl": "depth-flip-text.mp4",
+    "installCommand": "npx aio-ui add depth-flip-text",
+    "previewUrl": null,
+    "orderRank": "0|10006g:",
+    "addedAt": 1787059229017,
+    "lastUpdated": 1787060755895
+  },
+  {
+    "name": "circular-slider",
+    "slug": "circular-slider",
+    "title": "Circular Slider",
+    "description": "A circular carousel effect that rotates visual items into focus for campaigns, portfolios, testimonials, and feature highlights.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "CircularSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/circular-slider.jpg",
+    "videoUrl": "circular-slider.mp4",
+    "installCommand": "npx aio-ui add circular-slider",
+    "previewUrl": "/circular-slider",
+    "orderRank": "0|10007c:",
+    "addedAt": 1782104556000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "ascend-transition",
+    "slug": "ascend-transition",
+    "title": "Ascend Transition",
+    "description": "A vertical page transition that lifts one route into the next for brand sites, campaign pages, and editorial journeys that need a clean upward motion.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "AscendTransition",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/ascend-transition.jpg",
+    "videoUrl": "ascend-transition.mp4",
+    "installCommand": "npx aio-ui add ascend-transition",
+    "previewUrl": null,
+    "orderRank": "0|10007s:",
+    "addedAt": 1786542393736,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "chess-grid-transition",
+    "slug": "chess-grid-transition",
+    "title": "Chess Grid Transition",
+    "description": "A grid-based page transition that closes and opens routes through a staggered grid of sliding cells.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "ChessGridTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/chess-grid-transition.jpg",
+    "videoUrl": "chess-grid-transition.mp4",
+    "installCommand": "npx aio-ui add chess-grid-transition",
+    "previewUrl": "/page-transitions/chess-grid-transition",
+    "orderRank": "0|100080:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "directional-menu",
+    "slug": "directional-menu",
+    "title": "Directional Menu",
+    "description": "A direction-aware mega menu where hovering across the top-level items slides each panel in from the side you moved towards, with a separate tap-friendly, keyboard-accessible menu on smaller screens.",
+    "category": "navigation",
+    "categories": [
+      "navigation"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "DirectionalMenu",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/directional-menu.jpg",
+    "videoUrl": "directional-menu.mp4",
+    "installCommand": "npx aio-ui add directional-menu",
+    "previewUrl": "/navigation/directional-menu",
+    "orderRank": "0|100088:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "infinite-grid-gallery",
+    "slug": "infinite-grid-gallery",
+    "title": "Infinite Grid Gallery",
+    "description": "Transform image browsing into an endless spatial grid for portfolios, campaigns, and visual archives that need more depth than a flat gallery.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "InfiniteGridGallery",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/infinite-grid-gallery.jpg",
+    "videoUrl": "infinite-grid-gallery.mp4",
+    "installCommand": "npx aio-ui add infinite-grid-gallery",
+    "previewUrl": "/infinite-grid-gallery",
+    "orderRank": "0|100094:",
+    "addedAt": 1784592000000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "sticky-content-wrapper",
+    "slug": "sticky-content-wrapper",
+    "title": "Sticky Content Wrapper",
+    "description": "A pinned two-column scroll section that steps through paired text and images, swapping the copy with a fade and slide and wiping each image away to reveal the next.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "StickyContentWrapper",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/sticky-content-wrapper.jpg",
+    "videoUrl": "sticky-content-wrapper.mp4",
+    "installCommand": "npx aio-ui add sticky-content-wrapper",
+    "previewUrl": "/sticky-content-wrapper",
+    "orderRank": "0|10009k:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "ribbon-drift",
+    "slug": "ribbon-drift",
+    "title": "Ribbon Drift",
+    "description": "Shape selected work into a guided showcase where each project has room to earn the click before the visitor moves on.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "RibbonDrift",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/ribbon-drift.jpg",
+    "videoUrl": "portfolio-concept",
+    "installCommand": "npx aio-ui add ribbon-drift",
+    "previewUrl": null,
+    "orderRank": "0|1000a0:",
+    "addedAt": 1784678400000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "orbit-flip-slider",
+    "slug": "orbit-flip-slider",
+    "title": "Orbit Flip Slider",
+    "description": "A layout-switching image carousel for portfolios, lookbooks, visual archives, and campaign pages where a group of images should feel rearrangeable rather than locked into one static grid.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "OrbitFlipSlider",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/orbit-flip-slider.jpg",
+    "videoUrl": "orbit-flip-slider.mp4",
+    "installCommand": "npx aio-ui add orbit-flip-slider",
+    "previewUrl": null,
+    "orderRank": "0|1000aw:",
+    "addedAt": 1787310084712,
+    "lastUpdated": 1793616717000
+  },
+  {
+    "name": "infinite-perspective-slider",
+    "slug": "infinite-perspective-slider",
+    "title": "Infinite Perspective Slider",
+    "description": "A depth-led infinite slider that adds perspective, motion, and continuity to portfolio showcases, launch pages, and visual sequences.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "InfinitePerspectiveSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/infinite-perspective-slider.jpg",
+    "videoUrl": "infinite-perspective-slider.mp4",
+    "installCommand": "npx aio-ui add infinite-perspective-slider",
+    "previewUrl": "/infinite-perspective-slider",
+    "orderRank": "0|1000bs:",
+    "addedAt": 1781329408000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-faq",
+    "slug": "animated-faq",
+    "title": "Animated FAQ",
+    "description": "A button-controlled FAQ accordion built on Motion, with smooth or elastic opening, optional open on hover, staggered answers and muted or accent fills, for pricing pages, product objections, landing pages, and conversion-focused answer sections.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "motion",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "lucide-react",
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedFaq",
+    "version": "2.0.1",
+    "coverImage": "/images/effects/animated-faq.jpg",
+    "videoUrl": "animated-faq.mp4",
+    "installCommand": "npx aio-ui add animated-faq",
+    "previewUrl": "/animated-faq",
+    "orderRank": "0|1000co:",
+    "addedAt": 1780983720000,
+    "lastUpdated": 1793172865601
+  },
+  {
+    "name": "dimensional-switch-slider",
+    "slug": "dimensional-switch-slider",
+    "title": "Dimensional Switch Slider",
+    "description": "A 3D-feeling carousel for portfolios, campaign sections, product stories, and brand showcases where each slide should feel like a physical panel entering the scene.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "DimensionalSwitchSlider",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/dimensional-switch-slider.jpg",
+    "videoUrl": "dimensional-switch-slider.mp4",
+    "installCommand": "npx aio-ui add dimensional-switch-slider",
+    "previewUrl": null,
+    "orderRank": "0|1000dk:",
+    "addedAt": 1787310562294,
+    "lastUpdated": 1793616717000
+  },
+  {
+    "name": "block-transition",
+    "slug": "block-transition",
+    "title": "Block Transition",
+    "description": "A page transition effect that uses moving blocks or panels to cover, reveal, and connect route changes.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "BlockTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/block-transition.jpg",
+    "videoUrl": "block-transition.mp4",
+    "installCommand": "npx aio-ui add block-transition",
+    "previewUrl": "/page-transitions/block",
+    "orderRank": "0|1000e0:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "typing-text",
+    "slug": "typing-text",
+    "title": "Typing Text",
+    "description": "A typewriter-style text animation for developer tools, AI products, security pages, and technical brand moments where the copy should feel like it is being executed, not merely displayed.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "TypingText",
+    "version": "1.1.3",
+    "coverImage": "/images/effects/typing-text.jpg",
+    "videoUrl": "typing-text.mp4",
+    "installCommand": "npx aio-ui add typing-text",
+    "previewUrl": null,
+    "orderRank": "0|1000fc:",
+    "addedAt": 1786947412348,
+    "lastUpdated": 1787060873077
+  },
+  {
+    "name": "focus-text",
+    "slug": "focus-text",
+    "title": "Focus Text",
+    "description": "A focused text reveal for hero statements, editorial intros, product claims, and brand pages where copy should move from atmosphere into clarity.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "FocusText",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/focus-text.jpg",
+    "videoUrl": "focus-text.mp4",
+    "installCommand": "npx aio-ui add focus-text",
+    "previewUrl": null,
+    "orderRank": "0|1000g8:",
+    "addedAt": 1786972506536,
+    "lastUpdated": 1787060935969
+  },
+  {
+    "name": "variable-text-proximity",
+    "slug": "variable-text-proximity",
+    "title": "Variable Text Proximity",
+    "description": "A cursor-reactive text animation for hero copy, editorial statements, portfolio intros, and technical landing pages where typography should feel responsive without losing readability.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "Motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "VariableTextProximity",
+    "version": "1.0.5",
+    "coverImage": "/images/effects/variable-text-proximity.jpg",
+    "videoUrl": "variable-text-proximity.mp4",
+    "installCommand": "npx aio-ui add variable-text-proximity",
+    "previewUrl": null,
+    "orderRank": "0|1000go:",
+    "addedAt": 1787058458127,
+    "lastUpdated": 1787060892776
+  },
+  {
+    "name": "rolling-text",
+    "slug": "rolling-text",
+    "title": "Rolling Text",
+    "description": "A character-level text animation for logos, hero words, product names, launch titles, and technical brand moments where the final word should feel assembled rather than simply faded in.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "RollingText",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/rolling-text.jpg",
+    "videoUrl": "rolling-text.mp4",
+    "installCommand": "npx aio-ui add rolling-text",
+    "previewUrl": null,
+    "orderRank": "0|1000i0:",
+    "addedAt": 1787055963801,
+    "lastUpdated": 1787060852553
+  },
+  {
+    "name": "rectangular-text-reveal",
+    "slug": "rectangular-text-reveal",
+    "title": "Rectangular Text Reveal",
+    "description": "A boxed-mask text reveal that introduces short statements through a rectangular frame for graphic brand and campaign sections.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "RectangularTextReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/rectangular-text-reveal.jpg",
+    "videoUrl": "rectangular-text-reveal.mp4",
+    "installCommand": "npx aio-ui add rectangular-text-reveal",
+    "previewUrl": "/rectangular-text-reveal",
+    "orderRank": "0|1000lk:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "infinite-carousel",
+    "slug": "infinite-carousel",
+    "title": "Infinite Carousel",
+    "description": "Let users drag, tap, or browse through looping cards when the section needs momentum instead of a hard first-to-last ending.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "InfiniteCarousel",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/infinite-carousel.jpg",
+    "videoUrl": "infinite-carousel.mp4",
+    "installCommand": "npx aio-ui add infinite-carousel",
+    "previewUrl": "/infinite-carousel",
+    "orderRank": "0|1000p4:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "arc-flow-carousel",
+    "slug": "arc-flow-carousel",
+    "title": "Arc Flow Carousel",
+    "description": "A curved image carousel for portfolios, campaign galleries, editorial showcases, product stories, and brand sections where visual cards should feel like they are moving through a shared arc.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ArcFlowCarousel",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/arc-flow-carousel.jpg",
+    "videoUrl": "arc-flow-carousel.mp4",
+    "installCommand": "npx aio-ui add arc-flow-carousel",
+    "previewUrl": null,
+    "orderRank": "0|1000rc:",
+    "addedAt": 1787311494871,
+    "lastUpdated": 1793613041000
+  },
+  {
+    "name": "ellipse-carousel",
+    "slug": "ellipse-carousel",
+    "title": "Ellipse Carousel",
+    "description": "An elliptical image carousel for portfolios, visual archives, campaign pages, moodboards, and brand-led sections where the collection should feel spatial, light, and explorable.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "EllipseCarousel",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/ellipse-carousel.jpg",
+    "videoUrl": "ellipse-carousel.mp4",
+    "installCommand": "npx aio-ui add ellipse-carousel",
+    "previewUrl": null,
+    "orderRank": "0|1000rs:",
+    "addedAt": 1787312002115,
+    "lastUpdated": 1792520799000
+  },
+  {
+    "name": "number-counter",
+    "slug": "number-counter",
+    "title": "Number Counter",
+    "description": "Give important numbers a visible moment of arrival, so metrics feel noticed without becoming noisy or hard to trust.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "NumberCounter",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/number-counter.jpg",
+    "videoUrl": "counter",
+    "installCommand": "npx aio-ui add number-counter",
+    "previewUrl": "/number-counter",
+    "orderRank": "0|1000t4:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "zoom-slider",
+    "slug": "zoom-slider",
+    "title": "Zoom Slider",
+    "description": "An infinitely looping image strip where cards grow wider and taller as they travel across the screen, for product imagery, case studies, and image-led sections.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ZoomSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/zoom-slider.jpg",
+    "videoUrl": "zoom-slider.mp4",
+    "installCommand": "npx aio-ui add zoom-slider",
+    "previewUrl": "/webgl/zoom-slider",
+    "orderRank": "0|1000ts:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "grid-scale",
+    "slug": "grid-scale",
+    "title": "Grid Scale",
+    "description": "A scroll-linked reveal where a centred clip-path panel expands to fill the screen while corner blocks push out, grid lines dissolve, and keyword pills converge.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "GridScale",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/grid-scale.jpg",
+    "videoUrl": "grid-scale.mp4",
+    "installCommand": "npx aio-ui add grid-scale",
+    "previewUrl": "/grid-scale",
+    "orderRank": "0|1000ug:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "draggable-marquee",
+    "slug": "draggable-marquee",
+    "title": "Draggable Marquee",
+    "description": "A self-drifting image strip that users can grab, drag, and throw, with momentum that eases back into the loop.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "DraggableMarquee",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/draggable-marquee.jpg",
+    "videoUrl": "draggable-marquee.mp4",
+    "installCommand": "npx aio-ui add draggable-marquee",
+    "previewUrl": "/draggable-marquee",
+    "orderRank": "0|1000uw:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "scroll-distortion",
+    "slug": "scroll-distortion",
+    "title": "Scroll Distortion",
+    "description": "An experimental scroll effect that bends or warps selected visuals as users move between sections.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Three.js"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "ScrollDistortion",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/scroll-distortion.jpg",
+    "videoUrl": "scroll-distortion.mp4",
+    "installCommand": "npx aio-ui add scroll-distortion",
+    "previewUrl": "/scroll-distortion",
+    "orderRank": "0|1000vs:",
+    "addedAt": 1781160379000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "card-drift",
+    "slug": "card-drift",
+    "title": "Card Drift",
+    "description": "A draggable testimonial-card component that scatters cards across a full-screen stage so visitors can pick them up, throw them, and restack them.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "CardDrift",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/card-drift.jpg",
+    "videoUrl": "card-drift.mp4",
+    "installCommand": "npx aio-ui add card-drift",
+    "previewUrl": "/card-drift",
+    "orderRank": "0|1000w8:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "shear-wipe",
+    "slug": "shear-wipe",
+    "title": "Shear Wipe",
+    "description": "A slanted wipe that switches between two content panels inside one section with a sharp angled motion.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ShearWipe",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/shear-wipe.jpg",
+    "videoUrl": "shear-wipe.mp4",
+    "installCommand": "npx aio-ui add shear-wipe",
+    "previewUrl": null,
+    "orderRank": "0|1000y0:",
+    "addedAt": 1786542429469,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "clippath-slider",
+    "slug": "clippath-slider",
+    "title": "Clip Path Slider",
+    "description": "A carousel effect that reveals images through clip-path masks for portfolios, lookbooks, campaign visuals, and product showcases.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ClipPathSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/clippath-slider.jpg",
+    "videoUrl": "clippath-slider.mp4",
+    "installCommand": "npx aio-ui add clippath-slider",
+    "previewUrl": null,
+    "orderRank": "0|1000yg:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "ring-carousel",
+    "slug": "ring-carousel",
+    "title": "Ring Carousel",
+    "description": "Arrange a small visual set around a circular focus point, keeping the active item prominent while the collection stays in view.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "RingCarousel",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/ring-carousel.jpg",
+    "videoUrl": "ring-carousel.mp4",
+    "installCommand": "npx aio-ui add ring-carousel",
+    "previewUrl": null,
+    "orderRank": "0|1000yw:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "drop-text",
+    "slug": "drop-text",
+    "title": "Drop Text",
+    "description": "A gravity-led text animation for headlines, intros, and brand moments where the words should feel physical before they become fully readable.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "DropText",
+    "version": "2.0.0",
+    "coverImage": "/images/effects/drop-text.jpg",
+    "videoUrl": "drop-text.mp4",
+    "installCommand": "npx aio-ui add drop-text",
+    "previewUrl": null,
+    "orderRank": "0|100108:",
+    "addedAt": 1786945502734,
+    "lastUpdated": 1787060772252
+  },
+  {
+    "name": "cards-runway",
+    "slug": "cards-runway",
+    "title": "Cards Runway",
+    "description": "Turn a group of feature or story cards into a staged runway sequence where each idea gets a clean moment before the next one arrives.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "CardsRunway",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/cards-runway.jpg",
+    "videoUrl": "cards-runway.mp4",
+    "installCommand": "npx aio-ui add cards-runway",
+    "previewUrl": null,
+    "orderRank": "0|100114:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "flickering-text",
+    "slug": "flickering-text",
+    "title": "Flickering Text",
+    "description": "A controlled flicker animation for cinematic hero sections, cyber interfaces, launch pages, music campaigns, game-adjacent sites, and moody editorial layouts where typography needs atmosphere without losing readability.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "@gsap/react",
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "FlickeringText",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/flickering-text.jpg",
+    "videoUrl": "flickering-text.mp4",
+    "installCommand": "npx aio-ui add flickering-text",
+    "previewUrl": null,
+    "orderRank": "0|10011k:",
+    "addedAt": 1787056425368,
+    "lastUpdated": 1787060786173
+  },
+  {
+    "name": "hover-stack",
+    "slug": "hover-stack",
+    "title": "Hover Stack",
+    "description": "A fanned, overlapping stack of quote cards where hovering a card lifts and straightens it while its neighbours slide aside.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "Vanilla JS"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "HoverStack",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/hover-stack.jpg",
+    "videoUrl": "hover-stack.mp4",
+    "installCommand": "npx aio-ui add hover-stack",
+    "previewUrl": "/hover-stack",
+    "orderRank": "0|100120:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "interactive-list-preview",
+    "slug": "interactive-list-preview",
+    "title": "Interactive List Preview",
+    "description": "A list-preview component that connects feature names, services, or proof items to visible contextual previews.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "InteractiveListPreview",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/interactive-list-preview.jpg",
+    "videoUrl": "interactive-list-preview.mp4",
+    "installCommand": "npx aio-ui add interactive-list-preview",
+    "previewUrl": "/interactive-list-preview",
+    "orderRank": "0|10012g:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "parallax-slider",
+    "slug": "parallax-slider",
+    "title": "Parallax Slider",
+    "description": "A layered scroll slider that adds parallax depth to visual case studies, product showcases, and campaign galleries.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ParallaxSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/parallax-slider.jpg",
+    "videoUrl": "parallax-slider.mp4",
+    "installCommand": "npx aio-ui add parallax-slider",
+    "previewUrl": "/parallax-slider",
+    "orderRank": "0|10012w:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "chromatic-text",
+    "slug": "chromatic-text",
+    "title": "Chromatic Text",
+    "description": "A chromatic headline effect for portfolios, campaign pages, AI products, cyber brands, and experimental landing pages where the type should briefly distort without losing the message.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ChromaticText",
+    "version": "1.1.3",
+    "coverImage": "/images/effects/chromatic-text.jpg",
+    "videoUrl": "chromatic-text.mp4",
+    "installCommand": "npx aio-ui add chromatic-text",
+    "previewUrl": null,
+    "orderRank": "0|10013s:",
+    "addedAt": 1786947901352,
+    "lastUpdated": 1786962581596
+  },
+  {
+    "name": "text-convergence",
+    "slug": "text-convergence",
+    "title": "Text Convergence",
+    "description": "A scroll text animation that brings scattered words or phrases together into one resolved statement.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "TextConvergence",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/text-convergence.jpg",
+    "videoUrl": "text-convergence.mp4",
+    "installCommand": "npx aio-ui add text-convergence",
+    "previewUrl": "/text-convergence",
+    "orderRank": "0|100148:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "border-beam",
+    "slug": "border-beam",
+    "title": "Border Beam",
+    "description": "Add a moving beam of light around cards, forms, CTAs, and feature panels to guide attention without changing the componentâs real structure.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "CSS",
+      "Lucide-react"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "BorderBeam",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/border-beam.jpg",
+    "videoUrl": "border-beam.mp4",
+    "installCommand": "npx aio-ui add border-beam",
+    "previewUrl": null,
+    "orderRank": "0|100160:",
+    "addedAt": 1784592000000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "split-canvas",
+    "slug": "split-canvas",
+    "title": "Split Canvas",
+    "description": "A canvas-led scroll effect that splits or reveals visual states for before-after stories, AI launches, and transformation sections.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP ",
+      "Three.js",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "SplitCanvas",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/split-canvas.jpg",
+    "videoUrl": "split-canvas.mp4",
+    "installCommand": "npx aio-ui add split-canvas",
+    "previewUrl": "/split-canvas",
+    "orderRank": "0|10016g:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "parallax-footer",
+    "slug": "parallax-footer",
+    "title": "Parallax Footer",
+    "description": "A footer reveal effect that turns the end of a page into a polished final scroll moment.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "ParallaxFooter",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/parallax-footer.jpg",
+    "videoUrl": "parallax-footer.mp4",
+    "installCommand": "npx aio-ui add parallax-footer",
+    "previewUrl": "/parallax-footer",
+    "orderRank": "0|10016w:",
+    "addedAt": 1783555200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "webgl-slider",
+    "slug": "webgl-slider",
+    "title": "WebGL Slider",
+    "description": "Scroll image cards along a curved arc while a WebGL shader folds each card as it enters and leaves, so campaign visuals, product shots, and portfolio frames feel authored rather than swapped.",
+    "category": "carousels",
+    "categories": [
+      "carousels"
+    ],
+    "tier": "free",
+    "tags": [
+      "Three.js",
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": true,
+    "dependencies": [
+      "gsap",
+      "lenis",
+      "three"
+    ],
+    "registryDependencies": [],
+    "exportName": "WebGLSlider",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/webgl-slider.jpg",
+    "videoUrl": "webgl-slider.mp4",
+    "installCommand": "npx aio-ui add webgl-slider",
+    "previewUrl": "/webgl-slider",
+    "orderRank": "0|10017c:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "circular-split-roll",
+    "slug": "circular-split-roll",
+    "title": "Circular Split Roll",
+    "description": "A spatial slider that moves related items around a central focus point for product groups, service clusters, and curated showcases.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "CircularSplitRoll",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/circular-split-roll.jpg",
+    "videoUrl": "circular-split-roll.mp4",
+    "installCommand": "npx aio-ui add circular-split-roll",
+    "previewUrl": "/circular-split-roll",
+    "orderRank": "0|100188:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "circle-text-reveal",
+    "slug": "circle-text-reveal",
+    "title": "Circle Text Reveal",
+    "description": "A full-screen hover reveal where a circular mask follows the cursor and uncovers a second, hidden line of text in a contrasting colour, growing larger while the pointer is over the text.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "Motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "CircleTextReveal",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/circle-text-reveal.jpg",
+    "videoUrl": "circle-text-reveal.mp4",
+    "installCommand": "npx aio-ui add circle-text-reveal",
+    "previewUrl": null,
+    "orderRank": "0|100194:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "video-player",
+    "slug": "video-player",
+    "title": "Video Player",
+    "description": "A minimal branded video player with play, pause, mute, scrubbing and fullscreen controls for demos, case-study videos, and product proof.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "VideoPlayer",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/video-player.jpg",
+    "videoUrl": "video-player",
+    "installCommand": "npx aio-ui add video-player",
+    "previewUrl": "/video-player",
+    "orderRank": "0|1001a0:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-form",
+    "slug": "animated-form",
+    "title": "Animated Form",
+    "description": "An interactive form component with clear animated states for labels, validation, errors, submit progress, and success feedback.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "zod"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "zod"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedForm",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/animated-form.jpg",
+    "videoUrl": "form",
+    "installCommand": "npx aio-ui add animated-form",
+    "previewUrl": "/animated-form",
+    "orderRank": "0|1001ag:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "glitchy-text",
+    "slug": "glitchy-text",
+    "title": "Glitchy Text",
+    "description": "A cyber-style headline animation where each character rolls out and a fresh copy rolls in with a glitch-coloured echo, settling into readable, crawlable text.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "GlitchyText",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/glitchy-text.jpg",
+    "videoUrl": "glitchy-text.mp4",
+    "installCommand": "npx aio-ui add glitchy-text",
+    "previewUrl": "/glitchy-text",
+    "orderRank": "0|1001aw:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "mask-text-reveal",
+    "slug": "mask-text-reveal",
+    "title": "Mask Text Reveal",
+    "description": "A clean masked text reveal that wipes real DOM text into view line by line for SaaS headlines, section intros, and polished landing-page copy.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "MaskTextReveal",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/mask-text-reveal.jpg",
+    "videoUrl": "mask-text-reveal.mp4",
+    "installCommand": "npx aio-ui add mask-text-reveal",
+    "previewUrl": "/mask-text-reveal",
+    "orderRank": "0|1001bs:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-modal",
+    "slug": "animated-modal",
+    "title": "Animated Modal",
+    "description": "A focus-managed dialog component for confirmations, demo previews, compact forms, media lightboxes, and contextual help.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedModal",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-modal.jpg",
+    "videoUrl": "modal",
+    "installCommand": "npx aio-ui add animated-modal",
+    "previewUrl": "/animated-modal",
+    "orderRank": "0|1001c8:",
+    "addedAt": 1780531200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "overflow-text-reveal",
+    "slug": "overflow-text-reveal",
+    "title": "Overflow Text Reveal",
+    "description": "A clipped text reveal animation that lifts short copy into view without disturbing layout, readability, or page structure.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "OverflowTextReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/overflow-text-reveal.jpg",
+    "videoUrl": "overflow-text-reveal.mp4",
+    "installCommand": "npx aio-ui add overflow-text-reveal",
+    "previewUrl": "/overflow-text-reveal",
+    "orderRank": "0|1001d4:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "page-flip-transition",
+    "slug": "page-flip-transition",
+    "title": "Page Flip Transition",
+    "description": "An editorial page transition that uses a page-turn metaphor for portfolios, stories, and brand-led navigation.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "next-transition-router"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "FlipTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/page-flip-transition.jpg",
+    "videoUrl": "page-flip-transition.mp4",
+    "installCommand": "npx aio-ui add page-flip-transition",
+    "previewUrl": "/page-transitions/flip",
+    "orderRank": "0|1001dk:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "parallax-gallery",
+    "slug": "parallax-gallery",
+    "title": "Parallax Gallery",
+    "description": "A scroll-driven gallery where images slide through a centred frame, tilting and scaling as they pass, to create depth for editorial, fashion, photography, and visual campaign pages.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "ParallaxGallery",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/parallax-gallery.jpg",
+    "videoUrl": "frame-slider",
+    "installCommand": "npx aio-ui add parallax-gallery",
+    "previewUrl": "/frame-slider",
+    "orderRank": "0|1001eg:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "parallax-image-animation",
+    "slug": "parallax-image-animation",
+    "title": "Parallax Image",
+    "description": "A lightweight single-image parallax effect that adds subtle scroll depth to hero visuals, product photography, and section breaks.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ParallaxImageAnimation",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/parallax-image-animation.jpg",
+    "videoUrl": "parallax-image-animation",
+    "installCommand": "npx aio-ui add parallax-image-animation",
+    "previewUrl": "/parallax-image-animation",
+    "orderRank": "0|1001ew:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "perspective-text-reveal",
+    "slug": "perspective-text-reveal",
+    "title": "Perspective Text Reveal",
+    "description": "A spatial text reveal animation that gives headlines and launch claims a subtle depth-led arrival.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "PerspectiveTextReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/perspective-text-reveal.jpg",
+    "videoUrl": "perspective-text-reveal.mp4",
+    "installCommand": "npx aio-ui add perspective-text-reveal",
+    "previewUrl": "/perspective-text-reveal",
+    "orderRank": "0|1001fc:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "pixel-transition",
+    "slug": "pixel-transition",
+    "title": "Pixel Transition",
+    "description": "A pixel-dissolve page transition that breaks route changes into a crisp digital grid reveal.",
+    "category": "page-transitions",
+    "categories": [
+      "page-transitions"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP ",
+      "next-transition-router"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "next-transition-router"
+    ],
+    "registryDependencies": [],
+    "exportName": "PixelTransition",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/pixel-transition.jpg",
+    "videoUrl": "pixel-transition.mp4",
+    "installCommand": "npx aio-ui add pixel-transition",
+    "previewUrl": "/page-transitions/pixels",
+    "orderRank": "0|1001g8:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "scramble-text",
+    "slug": "scramble-text",
+    "title": "Scramble Text",
+    "description": "A decode-style text animation where characters scramble briefly before resolving into readable, crawlable HTML text.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ScrambleText",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/scramble-text.jpg",
+    "videoUrl": "scramble-text.mp4",
+    "installCommand": "npx aio-ui add scramble-text",
+    "previewUrl": "/scramble-text",
+    "orderRank": "0|1001go:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "scroll-shuffled-cards",
+    "slug": "scroll-shuffled-cards",
+    "title": "Scroll Shuffled Cards",
+    "description": "A scroll-driven card row that slides across a pinned section while each card drifts and tilts, adding motion to equal-weight cards without changing their order.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "ScrollShuffledCards",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/scroll-shuffled-cards.jpg",
+    "videoUrl": "scroll-shuffled-cards.mp4",
+    "installCommand": "npx aio-ui add scroll-shuffled-cards",
+    "previewUrl": "/scroll-shuffled-cards",
+    "orderRank": "0|1001h4:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "slide-text-reveal",
+    "slug": "slide-text-reveal",
+    "title": "Slide Text Reveal",
+    "description": "A restrained slide-in text animation for SaaS headlines, agency section intros, launch claims, and proof statements.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "SlideTextReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/slide-text-reveal.jpg",
+    "videoUrl": "slide-text-reveal.mp4",
+    "installCommand": "npx aio-ui add slide-text-reveal",
+    "previewUrl": "/slide-text-reveal",
+    "orderRank": "0|1001hk:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "square-translate",
+    "slug": "square-translate",
+    "title": "Square Translate",
+    "description": "A scroll-linked list animation where a small square marker travels down a column of text rows, scaling and rotating as it goes, while the rows near it slide sideways.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "SquareTranslate",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/square-translate.jpg",
+    "videoUrl": "square-translate.mp4",
+    "installCommand": "npx aio-ui add square-translate",
+    "previewUrl": "/square-translate",
+    "orderRank": "0|1001ig:",
+    "addedAt": 1781160379000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "stacking-cards",
+    "slug": "stacking-cards",
+    "title": "Stacking Cards",
+    "description": "A scroll-based card stack effect where each card slides up over the last while the previous one tilts, scales down and fades out.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lenis"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lenis"
+    ],
+    "registryDependencies": [],
+    "exportName": "StackingCards",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/stacking-cards.jpg",
+    "videoUrl": "stacking-cards.mp4",
+    "installCommand": "npx aio-ui add stacking-cards",
+    "previewUrl": "/stacking-cards",
+    "orderRank": "0|1001iw:",
+    "addedAt": 1784592000000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "svg-path",
+    "slug": "svg-path",
+    "title": "SVG Path Marquee",
+    "description": "An image marquee that moves a set of thumbnails continuously along an SVG path, with Circle, Spiral, and Wave tabs to switch the route and scrolling down speeding it up.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "Motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "SVGPath",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/svg-path.jpg",
+    "videoUrl": "svg-path.mp4",
+    "installCommand": "npx aio-ui add svg-path",
+    "previewUrl": "/svg-path",
+    "orderRank": "0|1001k8:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "svg-pixel-reveal",
+    "slug": "svg-pixel-reveal",
+    "title": "SVG Pixel Reveal",
+    "description": "A scroll-linked reveal that resolves an image from heavy pixelation to sharp using an SVG filter, for campaign visuals, product shots, and editorial imagery.",
+    "category": "scroll-effects",
+    "categories": [
+      "scroll-effects"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "SVGPixelReveal",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/svg-pixel-reveal.jpg",
+    "videoUrl": "svg-pixel-reveal.mp4",
+    "installCommand": "npx aio-ui add svg-pixel-reveal",
+    "previewUrl": "/svg-pixel-reveal",
+    "orderRank": "0|1001ko:",
+    "addedAt": 1783555200000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-tabs",
+    "slug": "animated-tabs",
+    "title": "Animated Tabs",
+    "description": "A keyboard-friendly animated tabs component for organizing dense product content, use cases, integrations, and equal-weight panels.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedTabs",
+    "version": "2.0.0",
+    "coverImage": "/images/effects/animated-tabs.jpg",
+    "videoUrl": "tabs",
+    "installCommand": "npx aio-ui add animated-tabs",
+    "previewUrl": "/animated-tabs",
+    "orderRank": "0|1001l4:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1793172894333
+  },
+  {
+    "name": "testimonial-swiper",
+    "slug": "testimonial-swiper",
+    "title": "Testimonial Swiper",
+    "description": "A one-at-a-time testimonial slider that moves through customer quotes with Previous and Next buttons, autoplay and line-by-line quote transitions.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP",
+      "Lucide-react"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap",
+      "lucide-react"
+    ],
+    "registryDependencies": [],
+    "exportName": "TestimonialSwiper",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/testimonial-swiper.jpg",
+    "videoUrl": "testimonial-swiper.mp4",
+    "installCommand": "npx aio-ui add testimonial-swiper",
+    "previewUrl": "/testimonial-swiper",
+    "orderRank": "0|1001lk:",
+    "addedAt": 1780566951000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "text-cloning",
+    "slug": "text-cloning",
+    "title": "Text Cloning",
+    "description": "A layered canvas text animation that stacks outline copies of a short word behind it and shifts them with the pointer to create depth, motion, and experimental headline energy.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "TextCloning",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/text-cloning.jpg",
+    "videoUrl": "text-cloning.mp4",
+    "installCommand": "npx aio-ui add text-cloning",
+    "previewUrl": "/text-cloning",
+    "orderRank": "0|1001m0:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "spotlight-text",
+    "slug": "spotlight-text",
+    "title": "Spotlight Text",
+    "description": "A cursor-following spotlight text effect that brightens the words under the pointer in a short paragraph, for statements, mission lines, and dark landing-page sections.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "Vanilla JS"
+    ],
+    "isFeatured": true,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "SpotlightText",
+    "version": "1.1.0",
+    "coverImage": "/images/effects/spotlight-text.jpg",
+    "videoUrl": "spotlight-text.mp4",
+    "installCommand": "npx aio-ui add spotlight-text",
+    "previewUrl": "/spotlight-text",
+    "orderRank": "0|1001m8:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "text-hover",
+    "slug": "text-hover",
+    "title": "Text Hover Expand",
+    "description": "An interactive text effect that expands short words or labels on hover for editorial links, playful navigation, and desktop brand moments.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP "
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "TextHover",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/text-hover.jpg",
+    "videoUrl": "text-hover.mp4",
+    "installCommand": "npx aio-ui add text-hover",
+    "previewUrl": "/text-hover",
+    "orderRank": "0|1001mg:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "text-stream",
+    "slug": "text-stream",
+    "title": "Text Stream",
+    "description": "A signal-like text animation that makes short technical headlines feel like data, motion, or language flowing through a line.",
+    "category": "text-animations",
+    "categories": [
+      "text-animations"
+    ],
+    "tier": "free",
+    "tags": [
+      "GSAP "
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "gsap"
+    ],
+    "registryDependencies": [],
+    "exportName": "TextStream",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/text-stream.jpg",
+    "videoUrl": "text-stream.mp4",
+    "installCommand": "npx aio-ui add text-stream",
+    "previewUrl": "/text-stream",
+    "orderRank": "0|1001mw:",
+    "addedAt": 1770681600000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "gooey-counter",
+    "slug": "gooey-counter",
+    "title": "Gooey Counter",
+    "description": "A full-screen canvas counter where grid blocks scatter and melt together through a gooey filter to form each number, counting from 0 up to a set maximum and looping.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "canvas"
+    ],
+    "isFeatured": false,
+    "dependencies": [],
+    "registryDependencies": [],
+    "exportName": "GooeyCounter",
+    "version": "1.0.2",
+    "coverImage": "/images/effects/gooey-counter.jpg",
+    "videoUrl": "gooey-counter.mp4",
+    "installCommand": "npx aio-ui add gooey-counter",
+    "previewUrl": "/gooey-counter",
+    "orderRank": "0|1001o8:",
+    "addedAt": 1780573510000,
+    "lastUpdated": 1786964290218
+  },
+  {
+    "name": "animated-date-picker",
+    "slug": "animated-date-picker",
+    "title": "Date Picker Component",
+    "description": "An animated single-date or date-range picker with smooth calendar transitions, a rolling trigger label on hover, gliding hover highlights, and month and year navigation.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "date-fns",
+      "lucide-react",
+      "motion",
+      "react-day-picker",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "date-fns",
+      "lucide-react",
+      "motion",
+      "react-day-picker",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedDatePicker",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-date-picker.jpg",
+    "videoUrl": "animated-date-picker.mp4",
+    "installCommand": "npx aio-ui add animated-date-picker",
+    "previewUrl": null,
+    "orderRank": "0|10038o:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616732000
+  },
+  {
+    "name": "animated-attachment",
+    "slug": "animated-attachment",
+    "title": "Attachment Component",
+    "description": "An animated attachment component with interactive file cards, upload progress, image previews, drag-and-drop reordering, and responsive feedback for file-management workflows.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "@gsap/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "@gsap/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedAttachment",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-attachment.jpg",
+    "videoUrl": "animated-attachment.mp4",
+    "installCommand": "npx aio-ui add animated-attachment",
+    "previewUrl": null,
+    "orderRank": "0|10040g:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616722000
+  },
+  {
+    "name": "animated-chat-bubble",
+    "slug": "animated-chat-bubble",
+    "title": "Bubble Component",
+    "description": "An animated chat bubble component with expressive message entrances, interactive emoji reactions, swipe-to-reply gestures, and responsive conversation feedback for modern messaging interfaces.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedChatBubble",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-chat-bubble.jpg",
+    "videoUrl": "animated-chat-bubble.mp4",
+    "installCommand": "npx aio-ui add animated-chat-bubble",
+    "previewUrl": null,
+    "orderRank": "0|1004s8:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-checkbox-group",
+    "slug": "animated-checkbox-group",
+    "title": "Checkbox Component",
+    "description": "An animated checkbox with elastic selection feedback, centre-out fills, selectable cards, and interactive controls for managing multiple choices",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedCheckboxGroup",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-checkbox-group.jpg",
+    "videoUrl": "animated-checkbox",
+    "installCommand": "npx aio-ui add animated-checkbox-group",
+    "previewUrl": null,
+    "orderRank": "0|1005k0:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767426000
+  },
+  {
+    "name": "animated-dropdown-menu",
+    "slug": "animated-dropdown-menu",
+    "title": "Dropdown Menu Component",
+    "description": "An animated dropdown menu with smooth panel expansion, staggered options, sliding highlights, rolling text, and responsive selection feedback.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedDropdownMenu",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-dropdown-menu.jpg",
+    "videoUrl": "animated-dropdown-menu.mp4",
+    "installCommand": "npx aio-ui add animated-dropdown-menu",
+    "previewUrl": null,
+    "orderRank": "0|1006bs:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767121000
+  },
+  {
+    "name": "animated-data-table",
+    "slug": "animated-data-table",
+    "title": "Table Component",
+    "description": "An animated data table with staggered row entrances, sliding highlights, interactive selection, drag reordering, and smooth transitions between changing datasets.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedDataTable",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-data-table.jpg",
+    "videoUrl": "animated-data-table.mp4",
+    "installCommand": "npx aio-ui add animated-data-table",
+    "previewUrl": null,
+    "orderRank": "0|10073k:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793614279000
+  },
+  {
+    "name": "animated-input-otp",
+    "slug": "animated-input-otp",
+    "title": "Input OTP Component",
+    "description": "An animated one-time password input with flowing focus indicators, character transitions, paste handling, and clear verification feedback for secure authentication workflows.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "input-otp",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "input-otp",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedInputOtp",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-input-otp.jpg",
+    "videoUrl": "animated-input-otp.mp4",
+    "installCommand": "npx aio-ui add animated-input-otp",
+    "previewUrl": null,
+    "orderRank": "0|1007vc:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767128000
+  },
+  {
+    "name": "animated-menubar",
+    "slug": "animated-menubar",
+    "title": "Menubar Component",
+    "description": "An animated application menubar with gliding dropdown panels, responsive menu switching, and interactive highlights for desktop-style web applications.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedMenubar",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-menubar.jpg",
+    "videoUrl": "animated-menubar.mp4",
+    "installCommand": "npx aio-ui add animated-menubar",
+    "previewUrl": null,
+    "orderRank": "0|1008n4:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767133000
+  },
+  {
+    "name": "animated-questionnaire",
+    "slug": "animated-questionnaire",
+    "title": "Questionnaire Component",
+    "description": "An animated multi-step questionnaire with directional transitions, interactive answer cards, keyboard shortcuts, and progress tracking for surveys, onboarding, and guided forms.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedQuestionnaire",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-questionnaire.jpg",
+    "videoUrl": "animated-questionnaire.mp4",
+    "installCommand": "npx aio-ui add animated-questionnaire",
+    "previewUrl": null,
+    "orderRank": "0|1009ew:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-radio-group",
+    "slug": "animated-radio-group",
+    "title": "Radio Component",
+    "description": "An animated radio component with sliding selection indicators, interactive option cards, elastic feedback, and customisable selection states for modern forms and product interfaces.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "motion"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "motion"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedRadioGroup",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-radio-group.jpg",
+    "videoUrl": "animated-radio-group.mp4",
+    "installCommand": "npx aio-ui add animated-radio-group",
+    "previewUrl": null,
+    "orderRank": "0|100a6o:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616722000
+  },
+  {
+    "name": "animated-sidebar",
+    "slug": "animated-sidebar",
+    "title": "Sidebar Component",
+    "description": "An animated sidebar with sliding navigation highlights, collapsible layouts, rolling notification badges, and responsive interactions for modern application interfaces.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedSidebar",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-sidebar.jpg",
+    "videoUrl": "animated-sidebar.mp4",
+    "installCommand": "npx aio-ui add animated-sidebar",
+    "previewUrl": null,
+    "orderRank": "0|100ayg:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767144000
+  },
+  {
+    "name": "animated-skeleton",
+    "slug": "animated-skeleton",
+    "title": "Skeleton Component",
+    "description": "An animated skeleton loader with shimmer, wave or pulse placeholders, staggered loading states, and a smooth crossfade that reveals the real content as the placeholders fade away.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedSkeleton",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-skeleton.jpg",
+    "videoUrl": "animated-skeleton.mp4",
+    "installCommand": "npx aio-ui add animated-skeleton",
+    "previewUrl": null,
+    "orderRank": "0|100bq8:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616717000
+  },
+  {
+    "name": "animated-slider",
+    "slug": "animated-slider",
+    "title": "Slider Component",
+    "description": "An animated slider with elastic track movement, spring-based value transitions, rolling numbers, and interactive controls for single values and ranges.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedSlider",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-slider.jpg",
+    "videoUrl": "animated-slider.mp4",
+    "installCommand": "npx aio-ui add animated-slider",
+    "previewUrl": null,
+    "orderRank": "0|100ci0:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-switch",
+    "slug": "animated-switch",
+    "title": "Switch Component",
+    "description": "An animated toggle switch with elastic press feedback, Apple-style dragging, spring-based movement, and customisable on/off states for modern interfaces.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedSwitch",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-switch.jpg",
+    "videoUrl": "animated-switch.mp4",
+    "installCommand": "npx aio-ui add animated-switch",
+    "previewUrl": null,
+    "orderRank": "0|100d9s:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767156000
+  },
+  {
+    "name": "animated-theme-switch",
+    "slug": "animated-theme-switch",
+    "title": "Theme Switch Component",
+    "description": "An animated theme switch with circular reveals, page-wide swipe and fade transitions, and interactive sun and moon icons for light and dark mode switching.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "gsap",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedThemeSwitch",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-theme-switch.jpg",
+    "videoUrl": "animated-theme-switch.mp4",
+    "installCommand": "npx aio-ui add animated-theme-switch",
+    "previewUrl": null,
+    "orderRank": "0|100etc:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-toast",
+    "slug": "animated-toast",
+    "title": "Toast Component",
+    "description": "An animated toast component with elastic notification stacks, swipe dismissal, expandable descriptions, and responsive status feedback for modern web applications.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedToast",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-toast.jpg",
+    "videoUrl": "animated-toast.mp4",
+    "installCommand": "npx aio-ui add animated-toast",
+    "previewUrl": null,
+    "orderRank": "0|100fl4:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-tooltip",
+    "slug": "animated-tooltip",
+    "title": "Tooltip Component",
+    "description": "An animated tooltip that follows the cursor or stays anchored to an element, with morphing content, elastic movement, and responsive transitions between controls.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedTooltip",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-tooltip.jpg",
+    "videoUrl": "animated-tooltip.mp4",
+    "installCommand": "npx aio-ui add animated-tooltip",
+    "previewUrl": null,
+    "orderRank": "0|100gcw:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793001862000
+  },
+  {
+    "name": "animated-button",
+    "slug": "animated-button",
+    "title": "Button Component",
+    "description": "An animated button with pointer-based fills, rolling and scrambling text, magnetic movement, and responsive press feedback for interactive websites and applications.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedButtonSet",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-button.jpg",
+    "videoUrl": "animated-button.mp4",
+    "installCommand": "npx aio-ui add animated-button",
+    "previewUrl": null,
+    "orderRank": "0|100h4o:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767170000
+  },
+  {
+    "name": "animated-command-menu",
+    "slug": "animated-command-menu",
+    "title": "Command Component",
+    "description": "An animated command palette with keyboard-driven search, morphing dropdowns, sliding result highlights, and responsive transitions between commands.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cmdk",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "cmdk",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedCommandMenu",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-command-menu.jpg",
+    "videoUrl": "animated-command-menu.mp4",
+    "installCommand": "npx aio-ui add animated-command-menu",
+    "previewUrl": null,
+    "orderRank": "0|100hwg:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616717000
+  },
+  {
+    "name": "animated-dialog",
+    "slug": "animated-dialog",
+    "title": "Dialog Component",
+    "description": "An animated dialog with trigger-origin expansion, elastic movement, coordinated content transitions, and responsive feedback for modal interactions.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedDialog",
+    "version": "1.0.1",
+    "coverImage": "/images/effects/animated-dialog.jpg",
+    "videoUrl": "animated-dialog.mp4",
+    "installCommand": "npx aio-ui add animated-dialog",
+    "previewUrl": null,
+    "orderRank": "0|100io8:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767177000
+  },
+  {
+    "name": "animated-drawer",
+    "slug": "animated-drawer",
+    "title": "Drawer Component",
+    "description": "An animated drawer with edge-based entrances, swipe-to-dismiss gestures, elastic movement, and staggered content transitions.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedDrawer",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-drawer.jpg",
+    "videoUrl": "animated-drawer.mp4",
+    "installCommand": "npx aio-ui add animated-drawer",
+    "previewUrl": null,
+    "orderRank": "0|100jg0:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1792767180000
+  },
+  {
+    "name": "animated-hover-card",
+    "slug": "animated-hover-card",
+    "title": "Hover Card Component",
+    "description": "An animated hover card with link previews or manual content, smooth scale and fade transitions, pointer-following movement, and a drawn-in link underline.",
+    "category": "components",
+    "categories": [
+      "components"
+    ],
+    "tier": "free",
+    "tags": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "isFeatured": false,
+    "dependencies": [
+      "@base-ui/react",
+      "class-variance-authority",
+      "lucide-react",
+      "motion",
+      "tailwind-merge"
+    ],
+    "registryDependencies": [],
+    "exportName": "AnimatedHoverCard",
+    "version": "1.0.0",
+    "coverImage": "/images/effects/animated-hover-card.jpg",
+    "videoUrl": "animated-hover-card.mp4",
+    "installCommand": "npx aio-ui add animated-hover-card",
+    "previewUrl": null,
+    "orderRank": "0|100kzk:",
+    "addedAt": 1792763756306,
+    "lastUpdated": 1793616728000
+  }
+]

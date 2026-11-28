@@ -1,0 +1,23 @@
+# Dependencies and build output
+node_modules/
+.next/
+.next-dev/
+out/
+dist/
+*.tsbuildinfo
+
+# Local environment and deployment state
+.env*
+!.env.example
+.vercel/
+
+# Local logs and scratch material
+*.log
+*.bak
+.rea-compare/
+specs/
+"my site/"
+
+# OS files
+Thumbs.db
+Desktop.ini

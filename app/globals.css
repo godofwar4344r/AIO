@@ -1,0 +1,474 @@
+@import url("/fonts/fonts.css");
+@tailwind components;
+@tailwind utilities;
+
+/* ================================================================== */
+/* AIO — AI Integration & Operations Brand Identity Tokens            */
+/* Palette: Obsidian #0A0A0A | Navy #0A1F44 | Crimson #7A0B1B |       */
+/*          Gold #C9A227 | Warm Ivory #FAF6F1 | Charcoal Ink #1F2937  */
+/* Typography: Playfair Display (Display/H1/H2) + Inter (UI/Body)     */
+/* ================================================================== */
+html:root,
+:root {
+  --aio-black: #0a0a0a;
+  --aio-navy: #0a1f44;
+  --aio-crimson: #7a0b1b;
+  --aio-gold: #c9a227;
+  --aio-gold-bright: #e3be49;
+  --aio-ivory: #faf6f1;
+  --aio-ink: #1f2937;
+
+  /* Map Hyperiux production tokens directly onto AIO visual system */
+  --font-aeonik: var(--font-aio-serif), "Playfair Display", Georgia, serif;
+  --font-avenir: var(--font-aio-sans), "Inter", system-ui, sans-serif;
+  --font-code: var(--font-aio-mono), "IBM Plex Mono", ui-monospace, monospace;
+
+  --background: var(--aio-black);
+  --white: #ffffff;
+  --foreground: var(--aio-ivory);
+  --secondary: #e7e0d6;
+  --primary: var(--aio-gold);
+  --color-primary: var(--aio-gold);
+  --primary-hover: var(--aio-gold-bright);
+  --color-primary-hover: var(--aio-gold-bright);
+  --dark-card: #101521;
+  --border: #cfc8be;
+  --muted-on-dark: #d9d4cc;
+  --muted: var(--muted-on-dark);
+  --grey: #272727;
+  --light-grey: #9a968e;
+  --light: var(--aio-ivory);
+  --ink: var(--aio-navy);
+  --success: #2ea86f;
+  --danger: var(--aio-crimson);
+  --success-strong: #1e8e50;
+  --danger-strong: #9e1227;
+}
+
+html {
+  background: var(--aio-black);
+  color-scheme: dark;
+}
+
+body {
+  background: var(--aio-black);
+  color: var(--aio-ivory);
+  font-family: var(--font-aio-sans), "Inter", system-ui, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Display & Section Headings -> Playfair Display Serif matching AIO Monogram */
+.type-display,
+.type-h1,
+.type-h2,
+h1,
+h2 {
+  font-family: var(--font-aio-serif), "Playfair Display", Georgia, serif !important;
+  letter-spacing: -0.02em;
+}
+
+#why .type-h1,
+#why .type-h2,
+#pricing .type-h1,
+#pricing .type-h2,
+#faq .type-h1,
+#faq .type-h2 {
+  color: var(--aio-navy);
+}
+
+#pricing .bg-\[\#141414\] .type-h2 {
+  color: var(--aio-ivory);
+}
+
+/* Selection & Scrollbar */
+::selection {
+  color: var(--aio-ivory) !important;
+  background: var(--aio-crimson) !important;
+}
+
+.effect-rank-slider,
+.template-rank-slider {
+  scrollbar-color: var(--aio-gold) transparent !important;
+}
+
+.effect-rank-slider::-webkit-scrollbar-thumb,
+.template-rank-slider::-webkit-scrollbar-thumb {
+  background: var(--aio-gold) !important;
+}
+
+/* Brand Gradient Headlines: Metallic Gold -> Bright Gold -> Deep Crimson */
+.gradient-text-animate,
+.gradient-text-single-word {
+  color: transparent !important;
+  background-image: linear-gradient(90deg, #c9a227, #ebd073, #9e1629, #c9a227) !important;
+  background-size: 300% 100% !important;
+  -webkit-background-clip: text !important;
+  background-clip: text !important;
+  -webkit-text-fill-color: transparent !important;
+}
+
+/* Direct Hex Overrides for captured production classes */
+.bg-\[\#FF6B00\],
+.bg-\[\#ff5f00\] {
+  background-color: var(--aio-gold) !important;
+}
+
+.text-\[\#ff5f00\] {
+  color: var(--aio-gold) !important;
+}
+
+/* Light Ivory Section Authority Headings & Charcoal Ink Copy */
+#why,
+#pricing,
+#faq {
+  background-color: var(--aio-ivory) !important;
+  color: var(--aio-ink) !important;
+}
+
+#why p,
+#faq p,
+#pricing span.text-\[\#6B6B6B\],
+#pricing .type-body {
+  color: var(--aio-ink);
+}
+
+#pricing .aio-pricing-3col {
+  display: grid !important;
+  grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  gap: 1.5rem !important;
+  align-items: stretch !important;
+}
+
+@media (max-width: 1024px) {
+  #pricing .aio-pricing-3col {
+    grid-template-columns: minmax(0, 1fr) !important;
+    gap: 1.75rem !important;
+  }
+}
+
+#pricing .aio-pricing-3col > article {
+  padding: clamp(1.5rem, 2.2vw, 2.5rem) !important;
+  justify-content: space-between !important;
+}
+
+#pricing .aio-price-digits {
+  font-size: clamp(2.3rem, 3.4vw, 3.8rem) !important;
+}
+
+#pricing article.bg-\[\#141414\],
+#pricing article.bg-\[\#0A1F44\],
+#pricing article[data-aio-tier="enterprise"] {
+  background-color: #0A0A0A !important;
+  border: 1px solid rgba(201, 162, 39, 0.55) !important;
+  color: var(--aio-ivory) !important;
+}
+
+#pricing article[data-aio-tier="free"] {
+  background-color: #ffffff !important;
+  border: 1px solid rgba(201, 162, 39, 0.45) !important;
+  color: var(--aio-navy) !important;
+}
+
+#pricing-plans-home-button-free {
+  background-color: var(--aio-gold) !important;
+  color: var(--aio-black) !important;
+  border: 1px solid rgba(10, 10, 10, 0.25) !important;
+  --btn-flash: #0a1f44 !important;
+  --btn-pre: #0a0a0a !important;
+}
+
+#pricing-plans-home-button-free:hover {
+  background-color: var(--aio-gold-bright) !important;
+}
+
+#pricing article[data-aio-tier="enterprise"] li,
+#pricing article[data-aio-tier="enterprise"] .type-body,
+#pricing article[data-aio-tier="enterprise"] p,
+#pricing article[data-aio-tier="enterprise"] span:not([data-aio-notice]):not(.bg-\[\#C9A227\]) {
+  color: var(--aio-ivory) !important;
+}
+
+#pricing article[data-aio-tier="enterprise"] [data-aio-notice="enterprise"],
+#pricing article[data-aio-tier="enterprise"] [data-aio-notice="managed"] {
+  color: var(--aio-gold-bright) !important;
+}
+
+#pricing article.bg-white {
+  background-color: #ffffff !important;
+  border-color: rgba(10, 31, 68, 0.16) !important;
+  color: var(--aio-ink) !important;
+}
+
+/* Priority / High-Impact Crimson & Navy CTA Buttons matching PDF Page 3 */
+#hero-browse-all-effects,
+#footer-upgrade-to-pro,
+#pricing-plans-home-button-plus {
+  background-color: var(--aio-crimson) !important;
+  color: var(--aio-ivory) !important;
+  border: 1px solid rgba(201, 162, 39, 0.45) !important;
+  --btn-flash: #e3be49 !important;
+  --btn-pre: #faf6f1 !important;
+}
+
+#hero-browse-all-effects:hover,
+#footer-upgrade-to-pro:hover,
+#pricing-plans-home-button-plus:hover {
+  background-color: #961025 !important;
+  border-color: var(--aio-gold) !important;
+}
+
+#hero-read-docs,
+#footer-browse-all-effects {
+  background-color: var(--aio-navy) !important;
+  color: var(--aio-ivory) !important;
+  border: 1px solid rgba(201, 162, 39, 0.4) !important;
+}
+
+#hero-read-docs:hover,
+#footer-browse-all-effects:hover {
+  background-color: #112d5e !important;
+  border-color: var(--aio-gold) !important;
+}
+
+#pricing-plans-home-button-pro {
+  background-color: var(--aio-navy) !important;
+  color: var(--aio-ivory) !important;
+  border: 1px solid rgba(10, 31, 68, 0.9) !important;
+  --btn-flash: #e3be49 !important;
+  --btn-pre: #faf6f1 !important;
+}
+
+#pricing-plans-home-button-pro:hover {
+  background-color: #133168 !important;
+  border-color: var(--aio-gold) !important;
+}
+
+/* Navbar primary CTA */
+#navbar-sign-in,
+#navbar-mobile-sign-in {
+  background-color: var(--aio-crimson) !important;
+  color: var(--aio-ivory) !important;
+  border: 1px solid rgba(201, 162, 39, 0.5) !important;
+}
+
+#navbar-sign-in:hover {
+  background-color: #961025 !important;
+  border-color: var(--aio-gold) !important;
+}
+
+/* Adaptive Contrast Rule: Light Header on Ivory sections vs Dark Header on Obsidian sections */
+nav[data-site-header="true"] .aio-nav-pill {
+  transition: background-color 0.35s ease, border-color 0.35s ease, color 0.35s ease;
+}
+
+nav[data-site-header="true"][data-aio-contrast="light"] .aio-nav-pill {
+  background-color: rgba(250, 246, 241, 0.9) !important;
+  border: 1px solid rgba(201, 162, 39, 0.4) !important;
+  color: var(--aio-navy) !important;
+  box-shadow: 0 10px 30px rgba(10, 31, 68, 0.08);
+}
+
+nav[data-site-header="true"][data-aio-contrast="light"] .aio-nav-pill a,
+nav[data-site-header="true"][data-aio-contrast="light"] .aio-nav-pill button {
+  color: var(--aio-navy) !important;
+}
+
+nav[data-site-header="true"][data-aio-contrast="light"] #sound-toggle-header {
+  background-color: rgba(250, 246, 241, 0.92) !important;
+  border-color: rgba(10, 31, 68, 0.25) !important;
+  color: var(--aio-navy) !important;
+}
+
+/* Brand Logo Sizing Guard */
+.aio-nav-logo-img {
+  height: 36px !important;
+  width: auto !important;
+  max-height: 40px !important;
+  max-width: 175px !important;
+  object-fit: contain !important;
+  display: block !important;
+}
+
+@media (max-width: 767px) {
+  .aio-nav-logo-img {
+    height: 30px !important;
+    max-width: 145px !important;
+  }
+}
+
+/* Color-Graded Smooth Toroidal Loop Video (AIO Gold & Crimson on Obsidian Black) */
+.aio-graded-video {
+  filter: hue-rotate(-7deg) saturate(1.18) contrast(1.12) brightness(0.95);
+  will-change: transform;
+}
+
+/* Easter Egg Dot (Metallic Gold glint with Crimson hover) */
+#easter-egg-open {
+  color: var(--aio-gold) !important;
+  -webkit-text-fill-color: var(--aio-gold) !important;
+}
+
+#easter-egg-open:hover {
+  color: var(--aio-crimson) !important;
+  -webkit-text-fill-color: var(--aio-crimson) !important;
+  text-shadow: 0 0 18px rgba(201, 162, 39, 0.85), 0 0 36px rgba(122, 11, 27, 0.65) !important;
+}
+
+/* Cursor Charge Ring & Focus */
+.hx-cursor-charge circle {
+  stroke: var(--aio-gold) !important;
+}
+
+/* ------------------------------------------------------------------ */
+/* Fixed hero / intro & reveals                                       */
+/* ------------------------------------------------------------------ */
+.hx-hero-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+  transition: opacity 0.7s ease-out;
+}
+.hx-hero-video {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: fill;
+  opacity: 0;
+  transition: opacity 1.1s ease-out;
+  pointer-events: none;
+}
+.hx-hero-video.is-live {
+  opacity: 1;
+}
+.hx-hero-tint,
+.hx-hero-glow {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+.hx-hero-tint {
+  display: none;
+}
+.hx-hero-glow {
+  background:
+    radial-gradient(42% 48% at 18% 96%, rgba(201, 162, 39, 0.18), transparent 72%),
+    radial-gradient(28% 26% at 92% 88%, rgba(122, 11, 27, 0.2), transparent 74%);
+  mix-blend-mode: screen;
+  opacity: 0;
+  transition: opacity 1.2s ease-out;
+}
+.hx-hero-video.is-live ~ .hx-hero-tint {
+  opacity: 0;
+}
+.hx-hero-video.is-live ~ .hx-hero-glow {
+  opacity: 1;
+}
+
+/* Loader */
+html[data-hx-loader] [data-hero-intro],
+html[data-hx-hero-intro] [data-hero-intro],
+html[data-hx-loader] nav[data-site-header],
+html[data-hx-hero-intro] nav[data-site-header] {
+  visibility: hidden !important;
+}
+[data-hx-loader-root] .count-digit {
+  transform: translateY(0);
+}
+[data-hx-loader-root] .hx-loader-actions {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+[data-hx-loader-root].is-ready .hx-loader-actions {
+  opacity: 1;
+  transform: none;
+}
+[data-hx-loader-root].is-leaving {
+  opacity: 0;
+  transform: scale(0.9);
+  transition: opacity 0.4s ease-in, transform 0.4s ease-in;
+  pointer-events: none;
+}
+
+/* Reveals */
+html.hx-js .hx-fadeup {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.9s cubic-bezier(0.16, 1, 0.3, 1), transform 0.9s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--hx-delay, 0s);
+}
+html.hx-js .hx-fadeup.is-in {
+  opacity: 1;
+  transform: none;
+}
+html.hx-js [data-hx-words] .word-mask > .word {
+  transform: translateY(110%);
+  transition: transform 1s cubic-bezier(0.16, 1, 0.3, 1);
+  transition-delay: var(--hx-word-delay, 0s);
+}
+html.hx-js [data-hx-words].is-in .word-mask > .word {
+  transform: translateY(0);
+}
+
+/* Break heading word fill */
+.bh-word {
+  color: rgba(250, 246, 241, 0.16);
+  transition: color 0.45s ease-out;
+}
+.bh-word.on {
+  color: var(--aio-ivory);
+}
+.bh-word.on:nth-last-child(-n + 3) {
+  color: var(--aio-gold);
+}
+
+/* Effects grid videos */
+.effect-video {
+  opacity: 0;
+  transition: opacity 0.4s ease-out;
+}
+.effect-video.is-playing {
+  opacity: 1;
+}
+
+/* Sound toggle & marquee */
+[data-sound-toggle] canvas {
+  pointer-events: none;
+}
+.hx-marquee-track {
+  animation: hx-marquee 26s linear infinite;
+}
+@keyframes hx-marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html.hx-js .hx-fadeup,
+  html.hx-js [data-hx-words] .word-mask > .word {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+/* Moments card text tab headline sizing */
+.hx-moments-text-headline {
+  font-family: var(--font-aio-serif), "Playfair Display", Georgia, serif;
+  font-size: calc(var(--cvw, min(1vw, 15.36px)) * 3.2);
+  line-height: 1.04;
+  text-transform: uppercase;
+}
+@media (max-width: 768px) {
+  .hx-moments-text-headline {
+    font-size: calc(var(--cvw, min(1vw, 15.36px)) * 7.6) !important;
+  }
+}
